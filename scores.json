@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29T10:56:39.053014+00:00",
+  "updated_at": "2026-11-29T11:53:37.342727+00:00",
   "date": "2026-11-29",
   "dates": [
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
-    "2026-12-25",
-    "2026-12-26"
+    "2026-12-27",
+    "2026-12-28"
   ],
   "horizon_days": 30,
   "response": [
@@ -114609,8 +114609,8 @@
         "date": "2026-11-29T11:30:00+03:00",
         "timestamp": 1795941000,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795941000,
+          "second": 1795944600
         },
         "venue": {
           "id": null,
@@ -114618,9 +114618,9 @@
           "city": "Tegal"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
           "extra": null
         }
       },
@@ -114639,27 +114639,27 @@
           "id": 11130,
           "name": "Persekat",
           "logo": "https://media.api-sports.io/football/teams/11130.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 28718,
           "name": "Persitara",
           "logo": "https://media.api-sports.io/football/teams/28718.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 8,
+        "away": 2
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 1
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 8,
+          "away": 2
         },
         "extratime": {
           "home": null,
@@ -115099,8 +115099,8 @@
         "date": "2026-11-29T12:00:00+03:00",
         "timestamp": 1795942800,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795942800,
+          "second": 1795946400
         },
         "venue": {
           "id": null,
@@ -115108,9 +115108,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
           "extra": null
         }
       },
@@ -115129,27 +115129,27 @@
           "id": 25064,
           "name": "Limkokwing University",
           "logo": "https://media.api-sports.io/football/teams/25064.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 20977,
           "name": "LDF",
           "logo": "https://media.api-sports.io/football/teams/20977.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "extratime": {
           "home": null,
@@ -115178,10 +115178,10 @@
           "city": "Prague"
         },
         "status": {
-          "long": "Second Half",
-          "short": "2H",
-          "elapsed": 85,
-          "extra": null
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 2
         }
       },
       "league": {
@@ -115199,18 +115199,18 @@
           "id": 8618,
           "name": "Slavia Praha II",
           "logo": "https://media.api-sports.io/football/teams/8618.png",
-          "winner": true
+          "winner": null
         },
         "away": {
           "id": 7270,
           "name": "Arsenal Česká Lípa",
           "logo": "https://media.api-sports.io/football/teams/7270.png",
-          "winner": false
+          "winner": null
         }
       },
       "goals": {
         "home": 1,
-        "away": 0
+        "away": 1
       },
       "score": {
         "halftime": {
@@ -115218,8 +115218,8 @@
           "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -115248,9 +115248,9 @@
           "city": "Tkibuli"
         },
         "status": {
-          "long": "Second Half",
-          "short": "2H",
-          "elapsed": 64,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
           "extra": null
         }
       },
@@ -115288,8 +115288,8 @@
           "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -115318,10 +115318,10 @@
           "city": "Wels"
         },
         "status": {
-          "long": "Second Half",
-          "short": "2H",
-          "elapsed": 69,
-          "extra": null
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 3
         }
       },
       "league": {
@@ -115358,8 +115358,8 @@
           "away": 1
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "extratime": {
           "home": null,
@@ -115388,10 +115388,10 @@
           "city": "Yangon"
         },
         "status": {
-          "long": "Second Half",
-          "short": "2H",
-          "elapsed": 68,
-          "extra": null
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 7
         }
       },
       "league": {
@@ -115420,7 +115420,7 @@
       },
       "goals": {
         "home": 0,
-        "away": 3
+        "away": 4
       },
       "score": {
         "halftime": {
@@ -115428,8 +115428,8 @@
           "away": 2
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 4
         },
         "extratime": {
           "home": null,
@@ -115520,7 +115520,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -115528,10 +115528,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 3
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 2
         }
       },
       "league": {
@@ -115549,17 +115549,17 @@
           "id": 7404,
           "name": "Fatsa Belediyespor",
           "logo": "https://media.api-sports.io/football/teams/7404.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 24603,
           "name": "Beykoz İshaklıspor",
           "logo": "https://media.api-sports.io/football/teams/24603.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 1,
+        "home": 3,
         "away": 1
       },
       "score": {
@@ -115590,7 +115590,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -115598,10 +115598,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 3
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": null
         }
       },
       "league": {
@@ -115660,7 +115660,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -115668,10 +115668,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 4
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 3
         }
       },
       "league": {
@@ -115689,17 +115689,17 @@
           "id": 6508,
           "name": "Akşehirspor",
           "logo": "https://media.api-sports.io/football/teams/6508.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 13407,
           "name": "Ayvalikgucu",
           "logo": "https://media.api-sports.io/football/teams/13407.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "score": {
@@ -115730,7 +115730,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -115738,10 +115738,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 1
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 4
         }
       },
       "league": {
@@ -115759,17 +115759,17 @@
           "id": 3587,
           "name": "Etimesgut SK",
           "logo": "https://media.api-sports.io/football/teams/3587.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 21997,
           "name": "Anadolu Üniversitesi",
           "logo": "https://media.api-sports.io/football/teams/21997.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 3,
         "away": 0
       },
       "score": {
@@ -115778,8 +115778,8 @@
           "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -115800,7 +115800,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -115808,10 +115808,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 1
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 89,
+          "extra": null
         }
       },
       "league": {
@@ -115829,17 +115829,17 @@
           "id": 7398,
           "name": "Diyarbekirspor",
           "logo": "https://media.api-sports.io/football/teams/7398.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 6341,
           "name": "Kırşehir Belediyespor",
           "logo": "https://media.api-sports.io/football/teams/6341.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 1,
+        "home": 3,
         "away": 1
       },
       "score": {
@@ -115870,7 +115870,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -115878,10 +115878,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 4
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 1
         }
       },
       "league": {
@@ -115909,7 +115909,7 @@
         }
       },
       "goals": {
-        "home": 1,
+        "home": 3,
         "away": 0
       },
       "score": {
@@ -115940,7 +115940,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -115948,10 +115948,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 7
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 1
         }
       },
       "league": {
@@ -115969,17 +115969,17 @@
           "id": 20295,
           "name": "Mazıdağı Fosfatspor",
           "logo": "https://media.api-sports.io/football/teams/20295.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 7408,
           "name": "Karaköprü Belediyespor",
           "logo": "https://media.api-sports.io/football/teams/7408.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "score": {
@@ -116010,7 +116010,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -116018,10 +116018,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 4
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 2
         }
       },
       "league": {
@@ -116050,7 +116050,7 @@
       },
       "goals": {
         "home": 3,
-        "away": 1
+        "away": 2
       },
       "score": {
         "halftime": {
@@ -116150,7 +116150,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -116158,10 +116158,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 2
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 3
         }
       },
       "league": {
@@ -116179,18 +116179,18 @@
           "id": 15101,
           "name": "Arnavutköy Belediyespor",
           "logo": "https://media.api-sports.io/football/teams/15101.png",
-          "winner": true
+          "winner": false
         },
         "away": {
           "id": 6536,
           "name": "Muş Sport Klübü",
           "logo": "https://media.api-sports.io/football/teams/6536.png",
-          "winner": false
+          "winner": true
         }
       },
       "goals": {
         "home": 1,
-        "away": 0
+        "away": 3
       },
       "score": {
         "halftime": {
@@ -116220,7 +116220,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -116228,10 +116228,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 6
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 89,
+          "extra": null
         }
       },
       "league": {
@@ -116259,8 +116259,8 @@
         }
       },
       "goals": {
-        "home": 3,
-        "away": 0
+        "home": 4,
+        "away": 1
       },
       "score": {
         "halftime": {
@@ -116290,7 +116290,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -116298,10 +116298,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 3
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 4
         }
       },
       "league": {
@@ -116329,8 +116329,8 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 0
+        "home": 2,
+        "away": 1
       },
       "score": {
         "halftime": {
@@ -116360,7 +116360,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -116368,10 +116368,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 4
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 2
         }
       },
       "league": {
@@ -116399,8 +116399,8 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 3
+        "home": 1,
+        "away": 5
       },
       "score": {
         "halftime": {
@@ -116430,7 +116430,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -116438,10 +116438,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 3
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 2
         }
       },
       "league": {
@@ -116469,8 +116469,8 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 2
+        "home": 2,
+        "away": 3
       },
       "score": {
         "halftime": {
@@ -116500,7 +116500,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -116508,10 +116508,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 2
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 88,
+          "extra": null
         }
       },
       "league": {
@@ -116529,17 +116529,17 @@
           "id": 6340,
           "name": "1461 Trabzon FK",
           "logo": "https://media.api-sports.io/football/teams/6340.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 3596,
           "name": "Kırklarelispor",
           "logo": "https://media.api-sports.io/football/teams/3596.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "score": {
@@ -116570,7 +116570,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -116578,10 +116578,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 3
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 1
         }
       },
       "league": {
@@ -116599,18 +116599,18 @@
           "id": 28244,
           "name": "Eyupspor U19",
           "logo": "https://media.api-sports.io/football/teams/28244.png",
-          "winner": true
+          "winner": null
         },
         "away": {
           "id": 16397,
           "name": "İstanbul Başakşehir U19",
           "logo": "https://media.api-sports.io/football/teams/16397.png",
-          "winner": false
+          "winner": null
         }
       },
       "goals": {
         "home": 2,
-        "away": 1
+        "away": 2
       },
       "score": {
         "halftime": {
@@ -116718,10 +116718,10 @@
           "city": "Grodno"
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": null
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 5
         }
       },
       "league": {
@@ -116749,8 +116749,8 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 2
+        "home": 2,
+        "away": 3
       },
       "score": {
         "halftime": {
@@ -116788,9 +116788,9 @@
           "city": "Mozyr"
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
           "extra": null
         }
       },
@@ -116828,8 +116828,8 @@
           "away": 1
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -116858,9 +116858,9 @@
           "city": "Jodino"
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
           "extra": null
         }
       },
@@ -116889,8 +116889,8 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 1
+        "home": 1,
+        "away": 2
       },
       "score": {
         "halftime": {
@@ -116898,8 +116898,8 @@
           "away": 1
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         },
         "extratime": {
           "home": null,
@@ -116928,9 +116928,9 @@
           "city": "Rostoshi"
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
           "extra": null
         }
       },
@@ -116949,18 +116949,18 @@
           "id": 1080,
           "name": "FC Orenburg",
           "logo": "https://media.api-sports.io/football/teams/1080.png",
-          "winner": true
+          "winner": false
         },
         "away": {
           "id": 6822,
           "name": "Rodina Moskva",
           "logo": "https://media.api-sports.io/football/teams/6822.png",
-          "winner": false
+          "winner": true
         }
       },
       "goals": {
         "home": 1,
-        "away": 0
+        "away": 2
       },
       "score": {
         "halftime": {
@@ -116990,7 +116990,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -116998,9 +116998,9 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
           "extra": 2
         }
       },
@@ -117030,7 +117030,7 @@
       },
       "goals": {
         "home": 0,
-        "away": 1
+        "away": 3
       },
       "score": {
         "halftime": {
@@ -117060,7 +117060,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -117068,10 +117068,10 @@
           "city": "Guadalajara"
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 2
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 6
         }
       },
       "league": {
@@ -117089,18 +117089,18 @@
           "id": 9900,
           "name": "Guadalajara",
           "logo": "https://media.api-sports.io/football/teams/9900.png",
-          "winner": true
+          "winner": null
         },
         "away": {
           "id": 9791,
           "name": "Atlético Paso",
           "logo": "https://media.api-sports.io/football/teams/9791.png",
-          "winner": false
+          "winner": null
         }
       },
       "goals": {
-        "home": 1,
-        "away": 0
+        "home": 2,
+        "away": 2
       },
       "score": {
         "halftime": {
@@ -117108,8 +117108,8 @@
           "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "extratime": {
           "home": null,
@@ -117480,7 +117480,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -117488,10 +117488,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 1
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 2
         }
       },
       "league": {
@@ -117520,7 +117520,7 @@
       },
       "goals": {
         "home": 0,
-        "away": 2
+        "away": 4
       },
       "score": {
         "halftime": {
@@ -117528,8 +117528,8 @@
           "away": 2
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 4
         },
         "extratime": {
           "home": null,
@@ -117550,7 +117550,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -117558,10 +117558,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 3
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 6
         }
       },
       "league": {
@@ -117620,7 +117620,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": 2618,
@@ -117628,9 +117628,9 @@
           "city": "Andorra la Vella"
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 36,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 71,
           "extra": null
         }
       },
@@ -117649,22 +117649,22 @@
           "id": 3354,
           "name": "Sporting Escaldes",
           "logo": "https://media.api-sports.io/football/teams/3354.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 3346,
           "name": "Carroi",
           "logo": "https://media.api-sports.io/football/teams/3346.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": 0,
+          "home": 2,
           "away": 0
         },
         "fulltime": {
@@ -117690,7 +117690,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -117698,10 +117698,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 1
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 5
         }
       },
       "league": {
@@ -117719,18 +117719,18 @@
           "id": 24358,
           "name": "Pro Vercelli U19",
           "logo": "https://media.api-sports.io/football/teams/24358.png",
-          "winner": true
+          "winner": null
         },
         "away": {
           "id": 15660,
           "name": "Cittadella U19",
           "logo": "https://media.api-sports.io/football/teams/15660.png",
-          "winner": false
+          "winner": null
         }
       },
       "goals": {
         "home": 1,
-        "away": 0
+        "away": 1
       },
       "score": {
         "halftime": {
@@ -117738,8 +117738,8 @@
           "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -117760,7 +117760,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -117768,10 +117768,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 2
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 6
         }
       },
       "league": {
@@ -117789,17 +117789,17 @@
           "id": 3680,
           "name": "Thanh Hóa",
           "logo": "https://media.api-sports.io/football/teams/3680.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 9161,
           "name": "Bình Phước",
           "logo": "https://media.api-sports.io/football/teams/9161.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "score": {
@@ -117808,8 +117808,8 @@
           "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -117830,7 +117830,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": 1065,
@@ -117838,10 +117838,10 @@
           "city": "Hamrun"
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 4
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 3
         }
       },
       "league": {
@@ -117869,7 +117869,7 @@
         }
       },
       "goals": {
-        "home": 1,
+        "home": 2,
         "away": 0
       },
       "score": {
@@ -117900,7 +117900,7 @@
         "timestamp": 1795946400,
         "periods": {
           "first": 1795946400,
-          "second": null
+          "second": 1795950000
         },
         "venue": {
           "id": null,
@@ -117908,10 +117908,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 3
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 4
         }
       },
       "league": {
@@ -117978,9 +117978,9 @@
           "city": "Kunlun"
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 26,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 61,
           "extra": null
         }
       },
@@ -118048,9 +118048,9 @@
           "city": "Istanbul"
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 26,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 61,
           "extra": null
         }
       },
@@ -118110,7 +118110,7 @@
         "timestamp": 1795948200,
         "periods": {
           "first": 1795948200,
-          "second": null
+          "second": 1795951800
         },
         "venue": {
           "id": null,
@@ -118118,9 +118118,9 @@
           "city": null
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 27,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 67,
           "extra": null
         }
       },
@@ -118139,22 +118139,22 @@
           "id": 8160,
           "name": "Intercity",
           "logo": "https://media.api-sports.io/football/teams/8160.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 9405,
           "name": "Peña Deportiva",
           "logo": "https://media.api-sports.io/football/teams/9405.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "score": {
         "halftime": {
-          "home": 0,
+          "home": 1,
           "away": 0
         },
         "fulltime": {
@@ -118180,7 +118180,7 @@
         "timestamp": 1795948200,
         "periods": {
           "first": 1795948200,
-          "second": null
+          "second": 1795951800
         },
         "venue": {
           "id": null,
@@ -118188,9 +118188,9 @@
           "city": null
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 26,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 65,
           "extra": null
         }
       },
@@ -118209,22 +118209,22 @@
           "id": 9811,
           "name": "Deportiva Minera",
           "logo": "https://media.api-sports.io/football/teams/9811.png",
-          "winner": false
+          "winner": null
         },
         "away": {
           "id": 9594,
           "name": "Valencia II",
           "logo": "https://media.api-sports.io/football/teams/9594.png",
-          "winner": true
+          "winner": null
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 1
       },
       "score": {
         "halftime": {
-          "home": 0,
+          "home": 1,
           "away": 1
         },
         "fulltime": {
@@ -118250,7 +118250,7 @@
         "timestamp": 1795948200,
         "periods": {
           "first": 1795948200,
-          "second": null
+          "second": 1795951800
         },
         "venue": {
           "id": 2919,
@@ -118258,9 +118258,9 @@
           "city": "Sevilla"
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 25,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 64,
           "extra": null
         }
       },
@@ -118289,7 +118289,7 @@
         }
       },
       "goals": {
-        "home": 1,
+        "home": 2,
         "away": 0
       },
       "score": {
@@ -118320,7 +118320,7 @@
         "timestamp": 1795948200,
         "periods": {
           "first": 1795948200,
-          "second": null
+          "second": 1795951800
         },
         "venue": {
           "id": null,
@@ -118328,9 +118328,9 @@
           "city": "Shamakhi"
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 26,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 65,
           "extra": null
         }
       },
@@ -118359,7 +118359,7 @@
         }
       },
       "goals": {
-        "home": 1,
+        "home": 2,
         "away": 0
       },
       "score": {
@@ -118390,7 +118390,7 @@
         "timestamp": 1795948200,
         "periods": {
           "first": 1795948200,
-          "second": null
+          "second": 1795951800
         },
         "venue": {
           "id": null,
@@ -118398,9 +118398,9 @@
           "city": null
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 23,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 59,
           "extra": null
         }
       },
@@ -118419,22 +118419,22 @@
           "id": 28104,
           "name": "SC Torrevieja",
           "logo": "https://media.api-sports.io/football/teams/28104.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 9694,
           "name": "Jove Español",
           "logo": "https://media.api-sports.io/football/teams/9694.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 2,
         "away": 0
       },
       "score": {
         "halftime": {
-          "home": 0,
+          "home": 2,
           "away": 0
         },
         "fulltime": {
@@ -118460,7 +118460,7 @@
         "timestamp": 1795948200,
         "periods": {
           "first": 1795948200,
-          "second": null
+          "second": 1795951800
         },
         "venue": {
           "id": null,
@@ -118468,9 +118468,9 @@
           "city": null
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 25,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 66,
           "extra": null
         }
       },
@@ -118499,13 +118499,13 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 1
+        "home": 1,
+        "away": 2
       },
       "score": {
         "halftime": {
           "home": 0,
-          "away": 1
+          "away": 2
         },
         "fulltime": {
           "home": null,
@@ -118530,7 +118530,7 @@
         "timestamp": 1795948200,
         "periods": {
           "first": 1795948200,
-          "second": null
+          "second": 1795951800
         },
         "venue": {
           "id": null,
@@ -118538,9 +118538,9 @@
           "city": null
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 25,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 65,
           "extra": null
         }
       },
@@ -118569,13 +118569,13 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 0
+        "home": 1,
+        "away": 1
       },
       "score": {
         "halftime": {
           "home": 0,
-          "away": 0
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -118600,7 +118600,7 @@
         "timestamp": 1795948200,
         "periods": {
           "first": 1795948200,
-          "second": null
+          "second": 1795951800
         },
         "venue": {
           "id": null,
@@ -118608,9 +118608,9 @@
           "city": null
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 29,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 68,
           "extra": null
         }
       },
@@ -118639,8 +118639,8 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 2
+        "home": 1,
+        "away": 4
       },
       "score": {
         "halftime": {
@@ -118670,7 +118670,7 @@
         "timestamp": 1795948200,
         "periods": {
           "first": 1795948200,
-          "second": null
+          "second": 1795951800
         },
         "venue": {
           "id": null,
@@ -118678,9 +118678,9 @@
           "city": null
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 26,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 66,
           "extra": null
         }
       },
@@ -118740,7 +118740,7 @@
         "timestamp": 1795948200,
         "periods": {
           "first": 1795948200,
-          "second": null
+          "second": 1795951800
         },
         "venue": {
           "id": null,
@@ -118748,9 +118748,9 @@
           "city": null
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 25,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 64,
           "extra": null
         }
       },
@@ -118810,7 +118810,7 @@
         "timestamp": 1795948200,
         "periods": {
           "first": 1795948200,
-          "second": null
+          "second": 1795951800
         },
         "venue": {
           "id": null,
@@ -118818,9 +118818,9 @@
           "city": null
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 27,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 66,
           "extra": null
         }
       },
@@ -118839,17 +118839,17 @@
           "id": 19489,
           "name": "Shabana",
           "logo": "https://media.api-sports.io/football/teams/19489.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 2474,
           "name": "Ulinzi Stars",
           "logo": "https://media.api-sports.io/football/teams/2474.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 2,
         "away": 0
       },
       "score": {
@@ -118880,7 +118880,7 @@
         "timestamp": 1795948200,
         "periods": {
           "first": 1795948200,
-          "second": null
+          "second": 1795951800
         },
         "venue": {
           "id": null,
@@ -118888,9 +118888,9 @@
           "city": null
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 24,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 63,
           "extra": null
         }
       },
@@ -118909,22 +118909,22 @@
           "id": 22244,
           "name": "Ellas Syros",
           "logo": "https://media.api-sports.io/football/teams/22244.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 953,
           "name": "Larisa",
           "logo": "https://media.api-sports.io/football/teams/953.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 3,
         "away": 0
       },
       "score": {
         "halftime": {
-          "home": 0,
+          "home": 2,
           "away": 0
         },
         "fulltime": {
@@ -118958,9 +118958,9 @@
           "city": "Tainan"
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 26,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 65,
           "extra": null
         }
       },
@@ -119020,7 +119020,7 @@
         "timestamp": 1795949100,
         "periods": {
           "first": 1795949100,
-          "second": null
+          "second": 1795952700
         },
         "venue": {
           "id": null,
@@ -119028,9 +119028,9 @@
           "city": null
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 10,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 46,
           "extra": null
         }
       },
@@ -119049,22 +119049,22 @@
           "id": 22138,
           "name": "Castellonense",
           "logo": "https://media.api-sports.io/football/teams/22138.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 9691,
           "name": "Elche II",
           "logo": "https://media.api-sports.io/football/teams/9691.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "score": {
         "halftime": {
-          "home": 0,
+          "home": 1,
           "away": 0
         },
         "fulltime": {
@@ -119090,7 +119090,7 @@
         "timestamp": 1795949100,
         "periods": {
           "first": 1795949100,
-          "second": null
+          "second": 1795952700
         },
         "venue": {
           "id": null,
@@ -119098,9 +119098,9 @@
           "city": null
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 12,
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 52,
           "extra": null
         }
       },
@@ -119159,7 +119159,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -119168,10 +119168,10 @@
           "city": "Andijan"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 4
         }
       },
       "league": {
@@ -119199,13 +119199,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -119229,7 +119229,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -119238,10 +119238,10 @@
           "city": "Qarshi"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 1
         }
       },
       "league": {
@@ -119259,23 +119259,23 @@
           "id": 4215,
           "name": "Nasaf",
           "logo": "https://media.api-sports.io/football/teams/4215.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 4219,
           "name": "Olmaliq",
           "logo": "https://media.api-sports.io/football/teams/4219.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -119369,7 +119369,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -119378,10 +119378,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 1
         }
       },
       "league": {
@@ -119409,13 +119409,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -119518,9 +119518,9 @@
           "city": "Ternopil"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
           "extra": null
         }
       },
@@ -119539,23 +119539,23 @@
           "id": 14434,
           "name": "Epitsentr Dunayivtsi",
           "logo": "https://media.api-sports.io/football/teams/14434.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 17161,
           "name": "LNZ Cherkasy",
           "logo": "https://media.api-sports.io/football/teams/17161.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -119588,8 +119588,8 @@
           "city": "Kryvyi Rih"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Time To Be Defined",
+          "short": "TBD",
           "elapsed": null,
           "extra": null
         }
@@ -119649,7 +119649,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -119658,9 +119658,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 20,
           "extra": null
         }
       },
@@ -119679,23 +119679,23 @@
           "id": 20830,
           "name": "Jarosław",
           "logo": "https://media.api-sports.io/football/teams/20830.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 16274,
           "name": "Wisłoka Dębica",
           "logo": "https://media.api-sports.io/football/teams/16274.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -119719,7 +119719,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -119728,10 +119728,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 4
         }
       },
       "league": {
@@ -119759,13 +119759,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -119789,7 +119789,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -119798,10 +119798,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 45,
+          "extra": 4
         }
       },
       "league": {
@@ -119819,23 +119819,23 @@
           "id": 26178,
           "name": "Widzew II",
           "logo": "https://media.api-sports.io/football/teams/26178.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 26179,
           "name": "Ząbkovia Ząbki",
           "logo": "https://media.api-sports.io/football/teams/26179.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -119859,7 +119859,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -119868,10 +119868,10 @@
           "city": "Ferrol"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 3
         }
       },
       "league": {
@@ -119889,23 +119889,23 @@
           "id": 9409,
           "name": "Racing Ferrol",
           "logo": "https://media.api-sports.io/football/teams/9409.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 10140,
           "name": "Mérida AD",
           "logo": "https://media.api-sports.io/football/teams/10140.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -119929,7 +119929,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -119938,10 +119938,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 1
         }
       },
       "league": {
@@ -119969,13 +119969,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -119999,7 +119999,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -120008,10 +120008,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 2
         }
       },
       "league": {
@@ -120039,13 +120039,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -120069,7 +120069,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -120078,9 +120078,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
           "extra": null
         }
       },
@@ -120109,13 +120109,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -120139,7 +120139,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -120148,10 +120148,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 2
         }
       },
       "league": {
@@ -120179,13 +120179,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -120209,7 +120209,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -120218,10 +120218,10 @@
           "city": "Marbella"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 1
         }
       },
       "league": {
@@ -120249,13 +120249,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -120279,7 +120279,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -120288,10 +120288,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 5
         }
       },
       "league": {
@@ -120319,13 +120319,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "fulltime": {
           "home": null,
@@ -120358,9 +120358,9 @@
           "city": "Penafiel"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
           "extra": null
         }
       },
@@ -120389,13 +120389,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -120428,9 +120428,9 @@
           "city": "Saint Petersburg"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
           "extra": null
         }
       },
@@ -120449,23 +120449,23 @@
           "id": 6811,
           "name": "Leningradets",
           "logo": "https://media.api-sports.io/football/teams/6811.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 6834,
           "name": "Volga Ulyanovsk",
           "logo": "https://media.api-sports.io/football/teams/6834.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -120498,9 +120498,9 @@
           "city": "Domodedovo"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
           "extra": null
         }
       },
@@ -120519,23 +120519,23 @@
           "id": 6833,
           "name": "Veles",
           "logo": "https://media.api-sports.io/football/teams/6833.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 1078,
           "name": "FC UFA",
           "logo": "https://media.api-sports.io/football/teams/1078.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -120699,7 +120699,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -120708,10 +120708,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 1
         }
       },
       "league": {
@@ -120739,13 +120739,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -120778,10 +120778,10 @@
           "city": "Sukhothai"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 45,
+          "extra": 9
         }
       },
       "league": {
@@ -120809,13 +120809,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -120909,7 +120909,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -120918,10 +120918,10 @@
           "city": "Nakhon Ratchasima"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 3
         }
       },
       "league": {
@@ -120939,23 +120939,23 @@
           "id": 2773,
           "name": "Nakhon Ratchasima FC",
           "logo": "https://media.api-sports.io/football/teams/2773.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 6610,
           "name": "Uttaradit",
           "logo": "https://media.api-sports.io/football/teams/6610.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -120979,7 +120979,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -120988,10 +120988,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 4
         }
       },
       "league": {
@@ -121019,13 +121019,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -121049,7 +121049,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -121058,10 +121058,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 4
         }
       },
       "league": {
@@ -121089,13 +121089,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -121119,7 +121119,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -121128,10 +121128,10 @@
           "city": "Sihanouk"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 4
         }
       },
       "league": {
@@ -121149,23 +121149,23 @@
           "id": 24520,
           "name": "Life Sihanoukville",
           "logo": "https://media.api-sports.io/football/teams/24520.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 5397,
           "name": "Visakha",
           "logo": "https://media.api-sports.io/football/teams/5397.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -121189,7 +121189,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -121198,10 +121198,10 @@
           "city": "Ourense"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 2
         }
       },
       "league": {
@@ -121219,23 +121219,23 @@
           "id": 9604,
           "name": "Arenteiro",
           "logo": "https://media.api-sports.io/football/teams/9604.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 15307,
           "name": "Viveiro",
           "logo": "https://media.api-sports.io/football/teams/15307.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -121259,7 +121259,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -121268,10 +121268,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 2
         }
       },
       "league": {
@@ -121289,23 +121289,23 @@
           "id": 15333,
           "name": "Avilés Stadium",
           "logo": "https://media.api-sports.io/football/teams/15333.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 9624,
           "name": "Gijón Industrial",
           "logo": "https://media.api-sports.io/football/teams/9624.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -121469,7 +121469,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -121478,10 +121478,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 3
         }
       },
       "league": {
@@ -121509,13 +121509,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -121539,7 +121539,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -121548,10 +121548,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 45,
+          "extra": 2
         }
       },
       "league": {
@@ -121569,23 +121569,23 @@
           "id": 9628,
           "name": "Llanes",
           "logo": "https://media.api-sports.io/football/teams/9628.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 9623,
           "name": "Covadonga",
           "logo": "https://media.api-sports.io/football/teams/9623.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -121609,7 +121609,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -121618,10 +121618,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 3
         }
       },
       "league": {
@@ -121639,23 +121639,23 @@
           "id": 9386,
           "name": "Escobedo",
           "logo": "https://media.api-sports.io/football/teams/9386.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 9652,
           "name": "Vimenor",
           "logo": "https://media.api-sports.io/football/teams/9652.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -121749,7 +121749,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -121758,10 +121758,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 3
         }
       },
       "league": {
@@ -121779,23 +121779,23 @@
           "id": 9670,
           "name": "Cerdanyola del Vallès",
           "logo": "https://media.api-sports.io/football/teams/9670.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 20264,
           "name": "Tona",
           "logo": "https://media.api-sports.io/football/teams/20264.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -121819,7 +121819,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -121828,10 +121828,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 1
         }
       },
       "league": {
@@ -121849,23 +121849,23 @@
           "id": 9392,
           "name": "L'Hospitalet",
           "logo": "https://media.api-sports.io/football/teams/9392.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 28101,
           "name": "Martinenc",
           "logo": "https://media.api-sports.io/football/teams/28101.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -121889,7 +121889,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -121898,10 +121898,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 5
         }
       },
       "league": {
@@ -121929,13 +121929,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -121959,7 +121959,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -121968,10 +121968,10 @@
           "city": "Fuenlabrada"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 2
         }
       },
       "league": {
@@ -121999,13 +121999,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -122029,7 +122029,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -122038,10 +122038,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 1
         }
       },
       "league": {
@@ -122069,13 +122069,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -122099,7 +122099,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -122108,10 +122108,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 3
         }
       },
       "league": {
@@ -122129,23 +122129,23 @@
           "id": 9719,
           "name": "Unión Adarve",
           "logo": "https://media.api-sports.io/football/teams/9719.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 24709,
           "name": "Cala Pozuelo",
           "logo": "https://media.api-sports.io/football/teams/24709.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -122239,7 +122239,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -122248,9 +122248,9 @@
           "city": "Salamanca"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
           "extra": null
         }
       },
@@ -122279,13 +122279,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -122309,7 +122309,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -122318,10 +122318,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 3
         }
       },
       "league": {
@@ -122339,23 +122339,23 @@
           "id": 9741,
           "name": "Almería II",
           "logo": "https://media.api-sports.io/football/teams/9741.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 20272,
           "name": "Arenas Armilla",
           "logo": "https://media.api-sports.io/football/teams/20272.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -122379,7 +122379,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -122388,10 +122388,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 45,
+          "extra": 1
         }
       },
       "league": {
@@ -122409,23 +122409,23 @@
           "id": 28108,
           "name": "Cantoria",
           "logo": "https://media.api-sports.io/football/teams/28108.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 9747,
           "name": "Huétor Vega",
           "logo": "https://media.api-sports.io/football/teams/9747.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -122449,7 +122449,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -122458,10 +122458,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 3
         }
       },
       "league": {
@@ -122479,23 +122479,23 @@
           "id": 17562,
           "name": "UD San Pedro",
           "logo": "https://media.api-sports.io/football/teams/17562.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 24962,
           "name": "Malaga City",
           "logo": "https://media.api-sports.io/football/teams/24962.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -122519,7 +122519,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -122528,10 +122528,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 2
         }
       },
       "league": {
@@ -122549,23 +122549,23 @@
           "id": 9598,
           "name": "Cádiz II",
           "logo": "https://media.api-sports.io/football/teams/9598.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 28109,
           "name": "Betis C",
           "logo": "https://media.api-sports.io/football/teams/28109.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "fulltime": {
           "home": null,
@@ -122589,7 +122589,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -122598,10 +122598,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 2
         }
       },
       "league": {
@@ -122619,23 +122619,23 @@
           "id": 9769,
           "name": "Utrera",
           "logo": "https://media.api-sports.io/football/teams/9769.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 9771,
           "name": "Xerez Deportivo",
           "logo": "https://media.api-sports.io/football/teams/9771.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -122659,7 +122659,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -122668,10 +122668,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 2
         }
       },
       "league": {
@@ -122699,13 +122699,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -122729,7 +122729,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -122738,10 +122738,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 1
         }
       },
       "league": {
@@ -122769,13 +122769,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -122799,7 +122799,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -122808,10 +122808,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 3
         }
       },
       "league": {
@@ -122829,23 +122829,23 @@
           "id": 26535,
           "name": "Dos Hermanas",
           "logo": "https://media.api-sports.io/football/teams/26535.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 21905,
           "name": "Chiclana",
           "logo": "https://media.api-sports.io/football/teams/21905.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -122869,7 +122869,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -122878,10 +122878,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 1
         }
       },
       "league": {
@@ -122909,13 +122909,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -123009,7 +123009,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -123018,10 +123018,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 1
         }
       },
       "league": {
@@ -123049,13 +123049,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -123079,7 +123079,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -123088,10 +123088,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 4
         }
       },
       "league": {
@@ -123109,23 +123109,23 @@
           "id": 9808,
           "name": "Atlético Pulpileño",
           "logo": "https://media.api-sports.io/football/teams/9808.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 9818,
           "name": "Olímpico Totana",
           "logo": "https://media.api-sports.io/football/teams/9818.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -123149,7 +123149,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -123158,10 +123158,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 3
         }
       },
       "league": {
@@ -123189,13 +123189,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -123219,7 +123219,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -123228,10 +123228,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 45,
+          "extra": 4
         }
       },
       "league": {
@@ -123259,13 +123259,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -123359,7 +123359,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -123368,10 +123368,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 1
         }
       },
       "league": {
@@ -123389,23 +123389,23 @@
           "id": 9887,
           "name": "Real Zaragoza II",
           "logo": "https://media.api-sports.io/football/teams/9887.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 9589,
           "name": "Ejea",
           "logo": "https://media.api-sports.io/football/teams/9589.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -123429,7 +123429,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -123438,10 +123438,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 45,
+          "extra": 2
         }
       },
       "league": {
@@ -123469,13 +123469,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "fulltime": {
           "home": null,
@@ -123499,7 +123499,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -123508,10 +123508,10 @@
           "city": "Balti"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 2
         }
       },
       "league": {
@@ -123539,13 +123539,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -123569,7 +123569,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -123578,9 +123578,9 @@
           "city": "Haiphong"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
           "extra": null
         }
       },
@@ -123599,23 +123599,23 @@
           "id": 3671,
           "name": "Hai Phong",
           "logo": "https://media.api-sports.io/football/teams/3671.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 3681,
           "name": "Viettel",
           "logo": "https://media.api-sports.io/football/teams/3681.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 2
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 2
         },
         "fulltime": {
           "home": null,
@@ -123639,7 +123639,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -123648,10 +123648,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 3
         }
       },
       "league": {
@@ -123669,23 +123669,23 @@
           "id": 16192,
           "name": "Mendiola",
           "logo": "https://media.api-sports.io/football/teams/16192.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 21578,
           "name": "Philippine Army",
           "logo": "https://media.api-sports.io/football/teams/21578.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -123718,9 +123718,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
           "extra": null
         }
       },
@@ -123739,23 +123739,23 @@
           "id": 26332,
           "name": "Taichung Rock FC",
           "logo": "https://media.api-sports.io/football/teams/26332.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 28419,
           "name": "Kaohsiung",
           "logo": "https://media.api-sports.io/football/teams/28419.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -123779,7 +123779,7 @@
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
         "periods": {
-          "first": null,
+          "first": 1795950000,
           "second": null
         },
         "venue": {
@@ -123788,10 +123788,10 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 2
         }
       },
       "league": {
@@ -123809,23 +123809,23 @@
           "id": 17151,
           "name": "Nizhny Novgorod U19",
           "logo": "https://media.api-sports.io/football/teams/17151.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 28731,
           "name": "Kirovets-Voskhozhdenie U19",
           "logo": "https://media.api-sports.io/football/teams/28731.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -123849,7 +123849,7 @@
         "date": "2026-11-29T14:15:00+03:00",
         "timestamp": 1795950900,
         "periods": {
-          "first": null,
+          "first": 1795950900,
           "second": null
         },
         "venue": {
@@ -123858,9 +123858,9 @@
           "city": "Jizzakh"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 38,
           "extra": null
         }
       },
@@ -123889,13 +123889,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -123998,9 +123998,9 @@
           "city": "The Hague"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 35,
           "extra": null
         }
       },
@@ -124029,13 +124029,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -124059,7 +124059,7 @@
         "date": "2026-11-29T14:15:00+03:00",
         "timestamp": 1795950900,
         "periods": {
-          "first": null,
+          "first": 1795950900,
           "second": null
         },
         "venue": {
@@ -124068,9 +124068,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 38,
           "extra": null
         }
       },
@@ -124089,23 +124089,23 @@
           "id": 8151,
           "name": "Andratx",
           "logo": "https://media.api-sports.io/football/teams/8151.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 22147,
           "name": "Arenal",
           "logo": "https://media.api-sports.io/football/teams/22147.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         },
         "fulltime": {
           "home": null,
@@ -124129,7 +124129,7 @@
         "date": "2026-11-29T14:15:00+03:00",
         "timestamp": 1795950900,
         "periods": {
-          "first": null,
+          "first": 1795950900,
           "second": null
         },
         "venue": {
@@ -124138,9 +124138,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 37,
           "extra": null
         }
       },
@@ -124169,13 +124169,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -124208,9 +124208,9 @@
           "city": "Udine"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 23,
           "extra": null
         }
       },
@@ -124229,23 +124229,23 @@
           "id": 494,
           "name": "Udinese",
           "logo": "https://media.api-sports.io/football/teams/494.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 502,
           "name": "Fiorentina",
           "logo": "https://media.api-sports.io/football/teams/502.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -124278,8 +124278,8 @@
           "city": "Kerdjali"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Postponed",
+          "short": "PST",
           "elapsed": null,
           "extra": null
         }
@@ -124339,7 +124339,7 @@
         "date": "2026-11-29T14:30:00+03:00",
         "timestamp": 1795951800,
         "periods": {
-          "first": null,
+          "first": 1795951800,
           "second": null
         },
         "venue": {
@@ -124348,9 +124348,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 20,
           "extra": null
         }
       },
@@ -124379,13 +124379,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -124418,9 +124418,9 @@
           "city": "Ayutthaya"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 24,
           "extra": null
         }
       },
@@ -124439,23 +124439,23 @@
           "id": 2803,
           "name": "Ayutthaya FC",
           "logo": "https://media.api-sports.io/football/teams/2803.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 2797,
           "name": "Rayong FC",
           "logo": "https://media.api-sports.io/football/teams/2797.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -124479,7 +124479,7 @@
         "date": "2026-11-29T14:30:00+03:00",
         "timestamp": 1795951800,
         "periods": {
-          "first": null,
+          "first": 1795951800,
           "second": null
         },
         "venue": {
@@ -124488,9 +124488,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 24,
           "extra": null
         }
       },
@@ -124519,13 +124519,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -124549,7 +124549,7 @@
         "date": "2026-11-29T14:30:00+03:00",
         "timestamp": 1795951800,
         "periods": {
-          "first": null,
+          "first": 1795951800,
           "second": null
         },
         "venue": {
@@ -124558,9 +124558,9 @@
           "city": "Tampines"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 23,
           "extra": null
         }
       },
@@ -124589,13 +124589,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -124619,7 +124619,7 @@
         "date": "2026-11-29T14:30:00+03:00",
         "timestamp": 1795951800,
         "periods": {
-          "first": null,
+          "first": 1795951800,
           "second": null
         },
         "venue": {
@@ -124628,9 +124628,9 @@
           "city": "Singapore"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 24,
           "extra": null
         }
       },
@@ -124659,13 +124659,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -124689,7 +124689,7 @@
         "date": "2026-11-29T14:30:00+03:00",
         "timestamp": 1795951800,
         "periods": {
-          "first": null,
+          "first": 1795951800,
           "second": null
         },
         "venue": {
@@ -124698,9 +124698,9 @@
           "city": "Arzignano"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 23,
           "extra": null
         }
       },
@@ -124729,13 +124729,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -124759,7 +124759,7 @@
         "date": "2026-11-29T14:30:00+03:00",
         "timestamp": 1795951800,
         "periods": {
-          "first": null,
+          "first": 1795951800,
           "second": null
         },
         "venue": {
@@ -124768,9 +124768,9 @@
           "city": "La Spezia"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 22,
           "extra": null
         }
       },
@@ -124789,23 +124789,23 @@
           "id": 515,
           "name": "Spezia",
           "logo": "https://media.api-sports.io/football/teams/515.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 9514,
           "name": "Pineto",
           "logo": "https://media.api-sports.io/football/teams/9514.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -124829,7 +124829,7 @@
         "date": "2026-11-29T14:30:00+03:00",
         "timestamp": 1795951800,
         "periods": {
-          "first": null,
+          "first": 1795951800,
           "second": null
         },
         "venue": {
@@ -124838,9 +124838,9 @@
           "city": "Barletta"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 20,
           "extra": null
         }
       },
@@ -124869,13 +124869,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -124899,7 +124899,7 @@
         "date": "2026-11-29T14:30:00+03:00",
         "timestamp": 1795951800,
         "periods": {
-          "first": null,
+          "first": 1795951800,
           "second": null
         },
         "venue": {
@@ -124908,9 +124908,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 21,
           "extra": null
         }
       },
@@ -124929,23 +124929,23 @@
           "id": 9647,
           "name": "Solares",
           "logo": "https://media.api-sports.io/football/teams/9647.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 9650,
           "name": "Torina",
           "logo": "https://media.api-sports.io/football/teams/9650.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -124969,7 +124969,7 @@
         "date": "2026-11-29T14:30:00+03:00",
         "timestamp": 1795951800,
         "periods": {
-          "first": null,
+          "first": 1795951800,
           "second": null
         },
         "venue": {
@@ -124978,9 +124978,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 21,
           "extra": null
         }
       },
@@ -125009,13 +125009,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -125039,7 +125039,7 @@
         "date": "2026-11-29T14:30:00+03:00",
         "timestamp": 1795951800,
         "periods": {
-          "first": null,
+          "first": 1795951800,
           "second": null
         },
         "venue": {
@@ -125048,9 +125048,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 20,
           "extra": null
         }
       },
@@ -125069,23 +125069,23 @@
           "id": 18096,
           "name": "Mollerussa",
           "logo": "https://media.api-sports.io/football/teams/18096.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 17528,
           "name": "L'Escala",
           "logo": "https://media.api-sports.io/football/teams/17528.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -125109,7 +125109,7 @@
         "date": "2026-11-29T14:30:00+03:00",
         "timestamp": 1795951800,
         "periods": {
-          "first": null,
+          "first": 1795951800,
           "second": null
         },
         "venue": {
@@ -125118,9 +125118,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 18,
           "extra": null
         }
       },
@@ -125149,13 +125149,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -125179,7 +125179,7 @@
         "date": "2026-11-29T14:30:00+03:00",
         "timestamp": 1795951800,
         "periods": {
-          "first": null,
+          "first": 1795951800,
           "second": null
         },
         "venue": {
@@ -125188,9 +125188,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 22,
           "extra": null
         }
       },
@@ -125219,13 +125219,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -125249,7 +125249,7 @@
         "date": "2026-11-29T14:30:00+03:00",
         "timestamp": 1795951800,
         "periods": {
-          "first": null,
+          "first": 1795951800,
           "second": null
         },
         "venue": {
@@ -125258,9 +125258,9 @@
           "city": "Margao"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 23,
           "extra": null
         }
       },
@@ -125289,13 +125289,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -125459,7 +125459,7 @@
         "date": "2026-11-29T14:45:00+03:00",
         "timestamp": 1795952700,
         "periods": {
-          "first": null,
+          "first": 1795952700,
           "second": null
         },
         "venue": {
@@ -125468,9 +125468,9 @@
           "city": "Vinkovci"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 8,
           "extra": null
         }
       },
@@ -125499,13 +125499,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -126028,8 +126028,8 @@
           "city": "Cacak"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Postponed",
+          "short": "PST",
           "elapsed": null,
           "extra": null
         }
@@ -129388,8 +129388,8 @@
           "city": "Veliko Tarnovo"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Postponed",
+          "short": "PST",
           "elapsed": null,
           "extra": null
         }
@@ -129458,8 +129458,8 @@
           "city": "Razgrad"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Postponed",
+          "short": "PST",
           "elapsed": null,
           "extra": null
         }
@@ -129528,8 +129528,8 @@
           "city": "Pleven"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Postponed",
+          "short": "PST",
           "elapsed": null,
           "extra": null
         }
@@ -718452,7 +718452,7 @@
         "flag": "https://media.api-sports.io/flags/sd.svg",
         "season": 2027,
         "round": "Regular Season - 7",
-        "standings": false
+        "standings": true
       },
       "teams": {
         "home": {
@@ -718522,7 +718522,7 @@
         "flag": "https://media.api-sports.io/flags/sd.svg",
         "season": 2027,
         "round": "Regular Season - 7",
-        "standings": false
+        "standings": true
       },
       "teams": {
         "home": {
@@ -720202,7 +720202,7 @@
         "flag": "https://media.api-sports.io/flags/sd.svg",
         "season": 2027,
         "round": "Regular Season - 7",
-        "standings": false
+        "standings": true
       },
       "teams": {
         "home": {
@@ -720272,7 +720272,7 @@
         "flag": "https://media.api-sports.io/flags/sd.svg",
         "season": 2027,
         "round": "Regular Season - 7",
-        "standings": false
+        "standings": true
       },
       "teams": {
         "home": {
@@ -720342,7 +720342,7 @@
         "flag": "https://media.api-sports.io/flags/sd.svg",
         "season": 2027,
         "round": "Regular Season - 7",
-        "standings": false
+        "standings": true
       },
       "teams": {
         "home": {
