@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T01:21:10.279910+00:00",
+  "updated_at": "2026-11-30T03:06:06.449730+00:00",
   "date": "2026-11-30",
   "dates": [
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-28",
-    "2026-12-29"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "horizon_days": 30,
   "response": [
@@ -13294,8 +13294,8 @@
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": 0,
@@ -19804,8 +19804,8 @@
       },
       "score": {
         "halftime": {
-          "home": 2,
-          "away": 1
+          "home": 1,
+          "away": 2
         },
         "fulltime": {
           "home": 2,
@@ -21994,7 +21994,7 @@
     {
       "fixture": {
         "id": 1565314,
-        "referee": "Rares George Vidican, Romania",
+        "referee": "R. Vidican",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-28T15:30:00+03:00",
         "timestamp": 1795869000,
@@ -22004,7 +22004,7 @@
         },
         "venue": {
           "id": 1315,
-          "name": "Stadionul Anghel Iordănescu",
+          "name": "Stadionul Anghel Iordanescu",
           "city": "Voluntari"
         },
         "status": {
@@ -22394,8 +22394,8 @@
       },
       "score": {
         "halftime": {
-          "home": 1,
-          "away": 0
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": 1,
@@ -30374,8 +30374,8 @@
       },
       "score": {
         "halftime": {
-          "home": 1,
-          "away": 0
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": 1,
@@ -30509,8 +30509,8 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 0
+        "home": 1,
+        "away": 1
       },
       "score": {
         "halftime": {
@@ -30518,8 +30518,8 @@
           "away": 0
         },
         "fulltime": {
-          "home": 0,
-          "away": 0
+          "home": 1,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -31704,8 +31704,8 @@
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
           "home": 2,
@@ -35433,6 +35433,76 @@
     },
     {
       "fixture": {
+        "id": 1644934,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-11-28T16:00:00+03:00",
+        "timestamp": 1795870800,
+        "periods": {
+          "first": 1795870800,
+          "second": 1795874400
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 424,
+        "name": "Ligue 1",
+        "country": "Congo-DR",
+        "logo": "https://media.api-sports.io/football/leagues/424.png",
+        "flag": "https://media.api-sports.io/flags/cd.svg",
+        "season": 2026,
+        "round": "Regular Season - 8",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 6435,
+          "name": "TP Mazembe",
+          "logo": "https://media.api-sports.io/football/teams/6435.png",
+          "winner": true
+        },
+        "away": {
+          "id": 8576,
+          "name": "Lubumbashi Sport",
+          "logo": "https://media.api-sports.io/football/teams/8576.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 4,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 2,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 4,
+          "away": 0
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
         "id": 1647677,
         "referee": null,
         "timezone": "Europe/Istanbul",
@@ -36820,76 +36890,6 @@
         "fulltime": {
           "home": 1,
           "away": 4
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1598992,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-11-28T16:30:00+03:00",
-        "timestamp": 1795872600,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 752,
-        "name": "Oberliga - Rheinland-Pfalz / Saar",
-        "country": "Germany",
-        "logo": "https://media.api-sports.io/football/leagues/752.png",
-        "flag": "https://media.api-sports.io/flags/de.svg",
-        "season": 2026,
-        "round": "Rheinland-Pfalz/Saar - 19",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 26592,
-          "name": "FC Emmelshausen-Karbach",
-          "logo": "https://media.api-sports.io/football/teams/26592.png",
-          "winner": null
-        },
-        "away": {
-          "id": 14524,
-          "name": "Schott Mainz",
-          "logo": "https://media.api-sports.io/football/teams/14524.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
         },
         "extratime": {
           "home": null,
@@ -41279,27 +41279,27 @@
           "id": 5609,
           "name": "Buckley Town",
           "logo": "https://media.api-sports.io/football/teams/5609.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 11303,
           "name": "Llanuwchllyn",
           "logo": "https://media.api-sports.io/football/teams/11303.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 2,
         "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -43134,7 +43134,7 @@
     {
       "fixture": {
         "id": 1642204,
-        "referee": "Jatinder Singh, India",
+        "referee": "J. Singh",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-28T17:00:00+03:00",
         "timestamp": 1795874400,
@@ -49784,7 +49784,7 @@
     {
       "fixture": {
         "id": 1565311,
-        "referee": "Istvan Kovacs, Romania",
+        "referee": "S. Kovacs",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-28T18:00:00+03:00",
         "timestamp": 1795878000,
@@ -54859,23 +54859,23 @@
           "id": 7631,
           "name": "Cleethorpes Town",
           "logo": "https://media.api-sports.io/football/teams/7631.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 8903,
           "name": "Quorn",
           "logo": "https://media.api-sports.io/football/teams/8903.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 3
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "fulltime": {
           "home": 2,
@@ -67968,8 +67968,8 @@
           "away": null
         },
         "fulltime": {
-          "home": 5,
-          "away": 5
+          "home": 0,
+          "away": 3
         },
         "extratime": {
           "home": null,
@@ -69302,8 +69302,8 @@
           "away": 0
         },
         "extratime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "penalty": {
           "home": 4,
@@ -70204,8 +70204,8 @@
       },
       "score": {
         "halftime": {
-          "home": 0,
-          "away": 1
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
           "home": 2,
@@ -75454,8 +75454,8 @@
       },
       "score": {
         "halftime": {
-          "home": 0,
-          "away": 1
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
           "home": 2,
@@ -76092,8 +76092,8 @@
           "away": 0
         },
         "extratime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "penalty": {
           "home": 4,
@@ -76664,7 +76664,7 @@
     {
       "fixture": {
         "id": 1550712,
-        "referee": null,
+        "referee": "V. Diaz",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-28T21:00:00+03:00",
         "timestamp": 1795888800,
@@ -76804,7 +76804,7 @@
     {
       "fixture": {
         "id": 1565313,
-        "referee": "Adrian Viorel Cojocaru, Romania",
+        "referee": "A. Cojocaru",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-28T21:00:00+03:00",
         "timestamp": 1795888800,
@@ -76814,7 +76814,7 @@
         },
         "venue": {
           "id": null,
-          "name": "Stadionul Steaua",
+          "name": "Arena Nationala",
           "city": "Bucharest"
         },
         "status": {
@@ -77344,8 +77344,8 @@
       },
       "score": {
         "halftime": {
-          "home": 1,
-          "away": 0
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": 1,
@@ -77702,8 +77702,8 @@
           "away": 1
         },
         "extratime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "penalty": {
           "home": null,
@@ -77869,8 +77869,8 @@
         },
         "status": {
           "long": "Match Finished",
-          "short": "FT",
-          "elapsed": 90,
+          "short": "PEN",
+          "elapsed": 120,
           "extra": null
         }
       },
@@ -77889,13 +77889,13 @@
           "id": 3067,
           "name": "Lannion",
           "logo": "https://media.api-sports.io/football/teams/3067.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 433,
           "name": "Laval",
           "logo": "https://media.api-sports.io/football/teams/433.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
@@ -83664,7 +83664,7 @@
     {
       "fixture": {
         "id": 1550713,
-        "referee": null,
+        "referee": "M. Araya Cruz",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T00:30:00+03:00",
         "timestamp": 1795901400,
@@ -96824,7 +96824,7 @@
     {
       "fixture": {
         "id": 1570850,
-        "referee": null,
+        "referee": "A. T. Alonso",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T14:00:00+03:00",
         "timestamp": 1795950000,
@@ -109564,7 +109564,7 @@
     {
       "fixture": {
         "id": 1565315,
-        "referee": "Andrei Florin Chivulete, Romania",
+        "referee": "A. Chivulete",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T16:00:00+03:00",
         "timestamp": 1795957200,
@@ -109574,7 +109574,7 @@
         },
         "venue": {
           "id": null,
-          "name": "Stadionul Oțelul",
+          "name": "Stadionul Otelul",
           "city": "Galati"
         },
         "status": {
@@ -110110,76 +110110,6 @@
         "fulltime": {
           "home": 2,
           "away": 2
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1586655,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-11-29T16:00:00+03:00",
-        "timestamp": 1795957200,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 84,
-        "name": "Regionalliga - Nord",
-        "country": "Germany",
-        "logo": "https://media.api-sports.io/football/leagues/84.png",
-        "flag": "https://media.api-sports.io/flags/de.svg",
-        "season": 2026,
-        "round": "North - 20",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 1623,
-          "name": "SV Drochtersen/Assel",
-          "logo": "https://media.api-sports.io/football/teams/1623.png",
-          "winner": null
-        },
-        "away": {
-          "id": 9340,
-          "name": "Hamburger SV II",
-          "logo": "https://media.api-sports.io/football/teams/9340.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
         },
         "extratime": {
           "home": null,
@@ -125674,7 +125604,7 @@
         },
         "venue": {
           "id": null,
-          "name": "Vivekananda Yuba Bharati Krirangan",
+          "name": "Salt Lake Stadium",
           "city": "Kolkata"
         },
         "status": {
@@ -136373,76 +136303,6 @@
     },
     {
       "fixture": {
-        "id": 1645888,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-11-29T19:00:00+03:00",
-        "timestamp": 1795968000,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 411,
-        "name": "Elite One",
-        "country": "Cameroon",
-        "logo": "https://media.api-sports.io/football/leagues/411.png",
-        "flag": "https://media.api-sports.io/flags/cm.svg",
-        "season": 2027,
-        "round": "Regular Season - 7",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 5556,
-          "name": "Aigle Royal",
-          "logo": "https://media.api-sports.io/football/teams/5556.png",
-          "winner": null
-        },
-        "away": {
-          "id": 5398,
-          "name": "APEJES Academy",
-          "logo": "https://media.api-sports.io/football/teams/5398.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
         "id": 1645890,
         "referee": null,
         "timezone": "Europe/Istanbul",
@@ -136485,216 +136345,6 @@
           "id": 5560,
           "name": "Canon",
           "logo": "https://media.api-sports.io/football/teams/5560.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1645891,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-11-29T19:00:00+03:00",
-        "timestamp": 1795968000,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 411,
-        "name": "Elite One",
-        "country": "Cameroon",
-        "logo": "https://media.api-sports.io/football/leagues/411.png",
-        "flag": "https://media.api-sports.io/flags/cm.svg",
-        "season": 2027,
-        "round": "Regular Season - 7",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 5564,
-          "name": "Panthère",
-          "logo": "https://media.api-sports.io/football/teams/5564.png",
-          "winner": null
-        },
-        "away": {
-          "id": 5401,
-          "name": "Cotonsport",
-          "logo": "https://media.api-sports.io/football/teams/5401.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1645892,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-11-29T19:00:00+03:00",
-        "timestamp": 1795968000,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 411,
-        "name": "Elite One",
-        "country": "Cameroon",
-        "logo": "https://media.api-sports.io/football/leagues/411.png",
-        "flag": "https://media.api-sports.io/flags/cm.svg",
-        "season": 2027,
-        "round": "Regular Season - 7",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 5410,
-          "name": "Stade Renard",
-          "logo": "https://media.api-sports.io/football/teams/5410.png",
-          "winner": null
-        },
-        "away": {
-          "id": 16524,
-          "name": "Dynamo de Douala",
-          "logo": "https://media.api-sports.io/football/teams/16524.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1645893,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-11-29T19:00:00+03:00",
-        "timestamp": 1795968000,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 411,
-        "name": "Elite One",
-        "country": "Cameroon",
-        "logo": "https://media.api-sports.io/football/leagues/411.png",
-        "flag": "https://media.api-sports.io/flags/cm.svg",
-        "season": 2027,
-        "round": "Regular Season - 7",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 25430,
-          "name": "Union Abong-Mbang",
-          "logo": "https://media.api-sports.io/football/teams/25430.png",
-          "winner": null
-        },
-        "away": {
-          "id": 20800,
-          "name": "Victoria United",
-          "logo": "https://media.api-sports.io/football/teams/20800.png",
           "winner": null
         }
       },
@@ -139734,7 +139384,7 @@
     {
       "fixture": {
         "id": 1570851,
-        "referee": null,
+        "referee": "A. Rodriguez",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T20:15:00+03:00",
         "timestamp": 1795972500,
@@ -140164,7 +139814,7 @@
         },
         "venue": {
           "id": null,
-          "name": "Stadionul Rapid-Giulești",
+          "name": "Superbet Arena - Giulesti",
           "city": "Bucharest"
         },
         "status": {
@@ -145558,9 +145208,9 @@
           "city": "La Florida"
         },
         "status": {
-          "long": "Second Half",
-          "short": "2H",
-          "elapsed": 85,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
           "extra": null
         }
       },
@@ -145598,8 +145248,8 @@
           "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -145628,8 +145278,8 @@
           "city": "Vina del Mar"
         },
         "status": {
-          "long": "Second Half",
-          "short": "2H",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": 90,
           "extra": null
         }
@@ -145649,17 +145299,17 @@
           "id": 2325,
           "name": "Everton de Vina",
           "logo": "https://media.api-sports.io/football/teams/2325.png",
-          "winner": false
+          "winner": null
         },
         "away": {
           "id": 2320,
           "name": "O'Higgins",
           "logo": "https://media.api-sports.io/football/teams/2320.png",
-          "winner": true
+          "winner": null
         }
       },
       "goals": {
-        "home": 1,
+        "home": 2,
         "away": 2
       },
       "score": {
@@ -145668,8 +145318,8 @@
           "away": 1
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "extratime": {
           "home": null,
@@ -145698,9 +145348,9 @@
           "city": "Chillan"
         },
         "status": {
-          "long": "Second Half",
-          "short": "2H",
-          "elapsed": 88,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
           "extra": null
         }
       },
@@ -145738,8 +145388,8 @@
           "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -145768,9 +145418,9 @@
           "city": "La Calera"
         },
         "status": {
-          "long": "Second Half",
-          "short": "2H",
-          "elapsed": 89,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
           "extra": null
         }
       },
@@ -145808,8 +145458,8 @@
           "away": 1
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -145838,10 +145488,10 @@
           "city": "Santa Cruz de la Sierra"
         },
         "status": {
-          "long": "Second Half",
-          "short": "2H",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": 90,
-          "extra": 1
+          "extra": null
         }
       },
       "league": {
@@ -145878,8 +145528,8 @@
           "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -145908,10 +145558,10 @@
           "city": "Medellin"
         },
         "status": {
-          "long": "Second Half",
-          "short": "2H",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": 90,
-          "extra": 1
+          "extra": null
         }
       },
       "league": {
@@ -145948,8 +145598,8 @@
           "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -145978,10 +145628,10 @@
           "city": "Buenos Aires"
         },
         "status": {
-          "long": "Second Half",
-          "short": "2H",
-          "elapsed": 90,
-          "extra": 3
+          "long": "Match Finished",
+          "short": "AET",
+          "elapsed": 120,
+          "extra": null
         }
       },
       "league": {
@@ -145999,17 +145649,17 @@
           "id": 451,
           "name": "Boca Juniors",
           "logo": "https://media.api-sports.io/football/teams/451.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 434,
           "name": "Gimnasia L.P.",
           "logo": "https://media.api-sports.io/football/teams/434.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "score": {
@@ -146018,12 +145668,12 @@
           "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "extratime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "penalty": {
           "home": null,
@@ -150513,6 +150163,76 @@
     },
     {
       "fixture": {
+        "id": 1652954,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-11-30T16:00:00+03:00",
+        "timestamp": 1796043600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 402,
+        "name": "Sudani Premier League",
+        "country": "Sudan",
+        "logo": "https://media.api-sports.io/football/leagues/402.png",
+        "flag": "https://media.api-sports.io/flags/sd.svg",
+        "season": 2027,
+        "round": "Regular Season - 2",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 5244,
+          "name": "Alamal Atbara",
+          "logo": "https://media.api-sports.io/football/teams/5244.png",
+          "winner": null
+        },
+        "away": {
+          "id": 28736,
+          "name": "Al Amir Dongola",
+          "logo": "https://media.api-sports.io/football/teams/28736.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
         "id": 1652955,
         "referee": null,
         "timezone": "Europe/Istanbul",
@@ -152193,6 +151913,216 @@
     },
     {
       "fixture": {
+        "id": 1645888,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-11-30T17:30:00+03:00",
+        "timestamp": 1796049000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 411,
+        "name": "Elite One",
+        "country": "Cameroon",
+        "logo": "https://media.api-sports.io/football/leagues/411.png",
+        "flag": "https://media.api-sports.io/flags/cm.svg",
+        "season": 2027,
+        "round": "Regular Season - 7",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 5556,
+          "name": "Aigle Royal",
+          "logo": "https://media.api-sports.io/football/teams/5556.png",
+          "winner": null
+        },
+        "away": {
+          "id": 5398,
+          "name": "APEJES Academy",
+          "logo": "https://media.api-sports.io/football/teams/5398.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1645892,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-11-30T17:30:00+03:00",
+        "timestamp": 1796049000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 411,
+        "name": "Elite One",
+        "country": "Cameroon",
+        "logo": "https://media.api-sports.io/football/leagues/411.png",
+        "flag": "https://media.api-sports.io/flags/cm.svg",
+        "season": 2027,
+        "round": "Regular Season - 7",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 5410,
+          "name": "Stade Renard",
+          "logo": "https://media.api-sports.io/football/teams/5410.png",
+          "winner": null
+        },
+        "away": {
+          "id": 16524,
+          "name": "Dynamo de Douala",
+          "logo": "https://media.api-sports.io/football/teams/16524.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1645893,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-11-30T17:30:00+03:00",
+        "timestamp": 1796049000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 411,
+        "name": "Elite One",
+        "country": "Cameroon",
+        "logo": "https://media.api-sports.io/football/leagues/411.png",
+        "flag": "https://media.api-sports.io/flags/cm.svg",
+        "season": 2027,
+        "round": "Regular Season - 7",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 25430,
+          "name": "Union Abong-Mbang",
+          "logo": "https://media.api-sports.io/football/teams/25430.png",
+          "winner": null
+        },
+        "away": {
+          "id": 20800,
+          "name": "Victoria United",
+          "logo": "https://media.api-sports.io/football/teams/20800.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
         "id": 1653245,
         "referee": null,
         "timezone": "Europe/Istanbul",
@@ -153425,76 +153355,6 @@
           "id": 6486,
           "name": "Bukovyna",
           "logo": "https://media.api-sports.io/football/teams/6486.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1652954,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-11-30T19:00:00+03:00",
-        "timestamp": 1796054400,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 402,
-        "name": "Sudani Premier League",
-        "country": "Sudan",
-        "logo": "https://media.api-sports.io/football/leagues/402.png",
-        "flag": "https://media.api-sports.io/flags/sd.svg",
-        "season": 2027,
-        "round": "Regular Season - 2",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 5244,
-          "name": "Alamal Atbara",
-          "logo": "https://media.api-sports.io/football/teams/5244.png",
-          "winner": null
-        },
-        "away": {
-          "id": 28736,
-          "name": "Al Amir Dongola",
-          "logo": "https://media.api-sports.io/football/teams/28736.png",
           "winner": null
         }
       },
@@ -171374,7 +171234,7 @@
     {
       "fixture": {
         "id": 1557491,
-        "referee": null,
+        "referee": "Andrew Kitchen",
         "timezone": "Europe/Istanbul",
         "date": "2026-12-01T23:00:00+03:00",
         "timestamp": 1796155200,
@@ -190805,76 +190665,6 @@
           "id": 18695,
           "name": "River Plate Res.",
           "logo": "https://media.api-sports.io/football/teams/18695.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1652987,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-12-03T00:00:00+03:00",
-        "timestamp": 1796245200,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 617,
-        "name": "Copa do Brasil U20",
-        "country": "Brazil",
-        "logo": "https://media.api-sports.io/football/leagues/617.png",
-        "flag": "https://media.api-sports.io/flags/br.svg",
-        "season": 2026,
-        "round": "Final",
-        "standings": false
-      },
-      "teams": {
-        "home": {
-          "id": 12968,
-          "name": "Palmeiras U20",
-          "logo": "https://media.api-sports.io/football/teams/12968.png",
-          "winner": null
-        },
-        "away": {
-          "id": 12952,
-          "name": "Atlético Mineiro U20",
-          "logo": "https://media.api-sports.io/football/teams/12952.png",
           "winner": null
         }
       },
@@ -219463,6 +219253,76 @@
     },
     {
       "fixture": {
+        "id": 1652987,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-12-05T02:00:00+03:00",
+        "timestamp": 1796425200,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 617,
+        "name": "Copa do Brasil U20",
+        "country": "Brazil",
+        "logo": "https://media.api-sports.io/football/leagues/617.png",
+        "flag": "https://media.api-sports.io/flags/br.svg",
+        "season": 2026,
+        "round": "Final",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 12968,
+          "name": "Palmeiras U20",
+          "logo": "https://media.api-sports.io/football/teams/12968.png",
+          "winner": null
+        },
+        "away": {
+          "id": 12952,
+          "name": "Atlético Mineiro U20",
+          "logo": "https://media.api-sports.io/football/teams/12952.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
         "id": 1647138,
         "referee": null,
         "timezone": "Europe/Istanbul",
@@ -234625,6 +234485,146 @@
           "id": 28447,
           "name": "Gamo Chencha",
           "logo": "https://media.api-sports.io/football/teams/28447.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1646488,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-12-05T15:00:00+03:00",
+        "timestamp": 1796472000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 813,
+        "name": "Elite Two",
+        "country": "Cameroon",
+        "logo": "https://media.api-sports.io/football/leagues/813.png",
+        "flag": "https://media.api-sports.io/flags/cm.svg",
+        "season": 2027,
+        "round": "Regular Season - 7",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 16526,
+          "name": "Jeunes Fauves",
+          "logo": "https://media.api-sports.io/football/teams/16526.png",
+          "winner": null
+        },
+        "away": {
+          "id": 27457,
+          "name": "Kumba",
+          "logo": "https://media.api-sports.io/football/teams/27457.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1646492,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-12-05T15:00:00+03:00",
+        "timestamp": 1796472000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 813,
+        "name": "Elite Two",
+        "country": "Cameroon",
+        "logo": "https://media.api-sports.io/football/leagues/813.png",
+        "flag": "https://media.api-sports.io/flags/cm.svg",
+        "season": 2027,
+        "round": "Regular Season - 7",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 10153,
+          "name": "Tonnerre",
+          "logo": "https://media.api-sports.io/football/teams/10153.png",
+          "winner": null
+        },
+        "away": {
+          "id": 5399,
+          "name": "Avion Academy",
+          "logo": "https://media.api-sports.io/football/teams/5399.png",
           "winner": null
         }
       },
@@ -256353,76 +256353,6 @@
     },
     {
       "fixture": {
-        "id": 1646488,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-12-05T17:00:00+03:00",
-        "timestamp": 1796479200,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 813,
-        "name": "Elite Two",
-        "country": "Cameroon",
-        "logo": "https://media.api-sports.io/football/leagues/813.png",
-        "flag": "https://media.api-sports.io/flags/cm.svg",
-        "season": 2027,
-        "round": "Regular Season - 7",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 16526,
-          "name": "Jeunes Fauves",
-          "logo": "https://media.api-sports.io/football/teams/16526.png",
-          "winner": null
-        },
-        "away": {
-          "id": 27457,
-          "name": "Kumba",
-          "logo": "https://media.api-sports.io/football/teams/27457.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
         "id": 1646489,
         "referee": null,
         "timezone": "Europe/Istanbul",
@@ -256465,216 +256395,6 @@
           "id": 5557,
           "name": "Bamboutos",
           "logo": "https://media.api-sports.io/football/teams/5557.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1646490,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-12-05T17:00:00+03:00",
-        "timestamp": 1796479200,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": "Douala"
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 813,
-        "name": "Elite Two",
-        "country": "Cameroon",
-        "logo": "https://media.api-sports.io/football/leagues/813.png",
-        "flag": "https://media.api-sports.io/flags/cm.svg",
-        "season": 2027,
-        "round": "Regular Season - 7",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 5407,
-          "name": "Les Astres",
-          "logo": "https://media.api-sports.io/football/teams/5407.png",
-          "winner": null
-        },
-        "away": {
-          "id": 28556,
-          "name": "Mintack",
-          "logo": "https://media.api-sports.io/football/teams/28556.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1646491,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-12-05T17:00:00+03:00",
-        "timestamp": 1796479200,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 813,
-        "name": "Elite Two",
-        "country": "Cameroon",
-        "logo": "https://media.api-sports.io/football/leagues/813.png",
-        "flag": "https://media.api-sports.io/flags/cm.svg",
-        "season": 2027,
-        "round": "Regular Season - 7",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 27458,
-          "name": "Sable",
-          "logo": "https://media.api-sports.io/football/teams/27458.png",
-          "winner": null
-        },
-        "away": {
-          "id": 28557,
-          "name": "Elecsport",
-          "logo": "https://media.api-sports.io/football/teams/28557.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1646492,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-12-05T17:00:00+03:00",
-        "timestamp": 1796479200,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 813,
-        "name": "Elite Two",
-        "country": "Cameroon",
-        "logo": "https://media.api-sports.io/football/leagues/813.png",
-        "flag": "https://media.api-sports.io/flags/cm.svg",
-        "season": 2027,
-        "round": "Regular Season - 7",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 10153,
-          "name": "Tonnerre",
-          "logo": "https://media.api-sports.io/football/teams/10153.png",
-          "winner": null
-        },
-        "away": {
-          "id": 5399,
-          "name": "Avion Academy",
-          "logo": "https://media.api-sports.io/football/teams/5399.png",
           "winner": null
         }
       },
@@ -259195,6 +258915,146 @@
           "id": 4915,
           "name": "Académica do Lobito",
           "logo": "https://media.api-sports.io/football/teams/4915.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1646490,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-12-05T17:30:00+03:00",
+        "timestamp": 1796481000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": "Douala"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 813,
+        "name": "Elite Two",
+        "country": "Cameroon",
+        "logo": "https://media.api-sports.io/football/leagues/813.png",
+        "flag": "https://media.api-sports.io/flags/cm.svg",
+        "season": 2027,
+        "round": "Regular Season - 7",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 5407,
+          "name": "Les Astres",
+          "logo": "https://media.api-sports.io/football/teams/5407.png",
+          "winner": null
+        },
+        "away": {
+          "id": 28556,
+          "name": "Mintack",
+          "logo": "https://media.api-sports.io/football/teams/28556.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1646491,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-12-05T17:30:00+03:00",
+        "timestamp": 1796481000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 813,
+        "name": "Elite Two",
+        "country": "Cameroon",
+        "logo": "https://media.api-sports.io/football/leagues/813.png",
+        "flag": "https://media.api-sports.io/flags/cm.svg",
+        "season": 2027,
+        "round": "Regular Season - 7",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 27458,
+          "name": "Sable",
+          "logo": "https://media.api-sports.io/football/teams/27458.png",
+          "winner": null
+        },
+        "away": {
+          "id": 28557,
+          "name": "Elecsport",
+          "logo": "https://media.api-sports.io/football/teams/28557.png",
           "winner": null
         }
       },
@@ -274973,6 +274833,76 @@
     },
     {
       "fixture": {
+        "id": 1613437,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-12-05T18:15:00+03:00",
+        "timestamp": 1796483700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 441,
+        "name": "Tercera División RFEF - Group 3",
+        "country": "Spain",
+        "logo": "https://media.api-sports.io/football/leagues/441.png",
+        "flag": "https://media.api-sports.io/flags/es.svg",
+        "season": 2026,
+        "round": "Group 3 - 14",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 9650,
+          "name": "Torina",
+          "logo": "https://media.api-sports.io/football/teams/9650.png",
+          "winner": null
+        },
+        "away": {
+          "id": 15337,
+          "name": "Revilla",
+          "logo": "https://media.api-sports.io/football/teams/15337.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
         "id": 1617111,
         "referee": null,
         "timezone": "Europe/Istanbul",
@@ -290135,6 +290065,76 @@
           "id": 9628,
           "name": "Llanes",
           "logo": "https://media.api-sports.io/football/teams/9628.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1613439,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-12-05T21:30:00+03:00",
+        "timestamp": 1796495400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 441,
+        "name": "Tercera División RFEF - Group 3",
+        "country": "Spain",
+        "logo": "https://media.api-sports.io/football/leagues/441.png",
+        "flag": "https://media.api-sports.io/flags/es.svg",
+        "season": 2026,
+        "round": "Group 3 - 14",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 20451,
+          "name": "Velarde",
+          "logo": "https://media.api-sports.io/football/teams/20451.png",
+          "winner": null
+        },
+        "away": {
+          "id": 15336,
+          "name": "Castro",
+          "logo": "https://media.api-sports.io/football/teams/15336.png",
           "winner": null
         }
       },
@@ -343545,146 +343545,6 @@
           "id": 9608,
           "name": "Barco",
           "logo": "https://media.api-sports.io/football/teams/9608.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1613437,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-12-06T20:00:00+03:00",
-        "timestamp": 1796576400,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 441,
-        "name": "Tercera División RFEF - Group 3",
-        "country": "Spain",
-        "logo": "https://media.api-sports.io/football/leagues/441.png",
-        "flag": "https://media.api-sports.io/flags/es.svg",
-        "season": 2026,
-        "round": "Group 3 - 14",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 9650,
-          "name": "Torina",
-          "logo": "https://media.api-sports.io/football/teams/9650.png",
-          "winner": null
-        },
-        "away": {
-          "id": 15337,
-          "name": "Revilla",
-          "logo": "https://media.api-sports.io/football/teams/15337.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1613439,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-12-06T20:00:00+03:00",
-        "timestamp": 1796576400,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 441,
-        "name": "Tercera División RFEF - Group 3",
-        "country": "Spain",
-        "logo": "https://media.api-sports.io/football/leagues/441.png",
-        "flag": "https://media.api-sports.io/flags/es.svg",
-        "season": 2026,
-        "round": "Group 3 - 14",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 20451,
-          "name": "Velarde",
-          "logo": "https://media.api-sports.io/football/teams/20451.png",
-          "winner": null
-        },
-        "away": {
-          "id": 15336,
-          "name": "Castro",
-          "logo": "https://media.api-sports.io/football/teams/15336.png",
           "winner": null
         }
       },
