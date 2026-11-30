@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T06:21:45.275664+00:00",
+  "updated_at": "2026-11-30T08:51:10.324073+00:00",
   "date": "2026-11-30",
   "dates": [
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-10",
-    "2026-12-11"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "horizon_days": 30,
   "response": [
@@ -784,13 +784,13 @@
     {
       "fixture": {
         "id": 1651250,
-        "referee": "Jose Burgos",
+        "referee": "J. Burgos",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-28T02:30:00+03:00",
         "timestamp": 1795822200,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795822200,
+          "second": 1795825800
         },
         "venue": {
           "id": 1633,
@@ -819,13 +819,13 @@
           "id": 2358,
           "name": "Liverpool Montevideo",
           "logo": "https://media.api-sports.io/football/teams/2358.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 2359,
           "name": "Racing Montevideo",
           "logo": "https://media.api-sports.io/football/teams/2359.png",
-          "winner": true
+          "winner": false
         }
       },
       "goals": {
@@ -834,8 +834,8 @@
       },
       "score": {
         "halftime": {
-          "home": 1,
-          "away": 0
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": 2,
@@ -846,8 +846,8 @@
           "away": 0
         },
         "penalty": {
-          "home": 2,
-          "away": 4
+          "home": 4,
+          "away": 2
         }
       }
     },
@@ -1414,13 +1414,13 @@
     {
       "fixture": {
         "id": 1649500,
-        "referee": "Drew Fischer",
+        "referee": "D. Fischer",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-28T04:00:00+03:00",
         "timestamp": 1795827600,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795827600,
+          "second": 1795831200
         },
         "venue": {
           "id": 12667,
@@ -1565,7 +1565,7 @@
         "venue": {
           "id": 0,
           "name": null,
-          "city": null
+          "city": "La Chorrera"
         },
         "status": {
           "long": "Match Finished",
@@ -1834,17 +1834,17 @@
     {
       "fixture": {
         "id": 1651121,
-        "referee": "Rosendo Mendoza",
+        "referee": "R. Mendoza",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-28T06:00:00+03:00",
         "timestamp": 1795834800,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795834800,
+          "second": 1795838400
         },
         "venue": {
           "id": 19223,
-          "name": "Rio Tinto Stadium",
+          "name": "America First Field",
           "city": "Sandy"
         },
         "status": {
@@ -20384,18 +20384,18 @@
     {
       "fixture": {
         "id": 1649506,
-        "referee": "Richard Sundell",
+        "referee": "Richard Sundell, Sweden",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-28T15:00:00+03:00",
         "timestamp": 1795867200,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795867200,
+          "second": 1795870800
         },
         "venue": {
           "id": 10496,
-          "name": "Påskbergsvallen",
-          "city": "Varberg"
+          "name": "Finnvedsvallen",
+          "city": "Varnamo"
         },
         "status": {
           "long": "Match Finished",
@@ -75894,13 +75894,13 @@
     {
       "fixture": {
         "id": 1649499,
-        "referee": "Joseph Dickerson",
+        "referee": "J. Dickerson",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-28T20:30:00+03:00",
         "timestamp": 1795887000,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795887000,
+          "second": 1795890600
         },
         "venue": {
           "id": 18659,
@@ -81564,17 +81564,17 @@
     {
       "fixture": {
         "id": 1649501,
-        "referee": "Armando Villarreal",
+        "referee": "A. Villarreal",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-28T22:30:00+03:00",
         "timestamp": 1795894200,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795894200,
+          "second": 1795897800
         },
         "venue": {
           "id": 19418,
-          "name": "BBVA Compass Stadium",
+          "name": "Shell Energy Stadium",
           "city": "Houston"
         },
         "status": {
@@ -84084,17 +84084,17 @@
     {
       "fixture": {
         "id": 1649503,
-        "referee": "Rubiel Vazquez",
+        "referee": "R. Vazquez",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T00:30:00+03:00",
         "timestamp": 1795901400,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795901400,
+          "second": 1795905000
         },
         "venue": {
           "id": 1620,
-          "name": "Talen Energy Stadium",
+          "name": "Subaru Park",
           "city": "Philadelphia"
         },
         "status": {
@@ -84714,7 +84714,7 @@
     {
       "fixture": {
         "id": 1557238,
-        "referee": null,
+        "referee": "J. Padilla",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T02:00:00+03:00",
         "timestamp": 1795906800,
@@ -84784,7 +84784,7 @@
     {
       "fixture": {
         "id": 1557239,
-        "referee": null,
+        "referee": "I. Bych",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T02:00:00+03:00",
         "timestamp": 1795906800,
@@ -84854,7 +84854,7 @@
     {
       "fixture": {
         "id": 1557240,
-        "referee": null,
+        "referee": "B. Meyer",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T02:00:00+03:00",
         "timestamp": 1795906800,
@@ -84924,7 +84924,7 @@
     {
       "fixture": {
         "id": 1557241,
-        "referee": null,
+        "referee": "G. Flores",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T02:00:00+03:00",
         "timestamp": 1795906800,
@@ -85484,13 +85484,13 @@
     {
       "fixture": {
         "id": 1651632,
-        "referee": "Facundo Tello",
+        "referee": "F. Tello",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T02:00:00+03:00",
         "timestamp": 1795906800,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795906800,
+          "second": 1795910400
         },
         "venue": {
           "id": 115,
@@ -85764,13 +85764,13 @@
     {
       "fixture": {
         "id": 1651122,
-        "referee": "Pierre Luce Lauziere",
+        "referee": "P. Lauziere",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T02:30:00+03:00",
         "timestamp": 1795908600,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795908600,
+          "second": 1795912200
         },
         "venue": {
           "id": 19229,
@@ -87234,18 +87234,18 @@
     {
       "fixture": {
         "id": 1651630,
-        "referee": "Nazareno Arasa",
+        "referee": "N. Arasa",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T04:00:00+03:00",
         "timestamp": 1795914000,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795914000,
+          "second": 1795917600
         },
         "venue": {
           "id": null,
           "name": "Estadio Presidente Peron",
-          "city": "Avellaneda"
+          "city": "Cordoba"
         },
         "status": {
           "long": "Match Finished",
@@ -87374,17 +87374,17 @@
     {
       "fixture": {
         "id": 1649502,
-        "referee": "Victor Rivas",
+        "referee": "V. Rivas",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T04:30:00+03:00",
         "timestamp": 1795915800,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795915800,
+          "second": 1795919400
         },
         "venue": {
           "id": null,
-          "name": "Banc of California Stadium",
+          "name": "BMO Stadium",
           "city": "Los Angeles"
         },
         "status": {
@@ -87455,7 +87455,7 @@
         "venue": {
           "id": 0,
           "name": null,
-          "city": null
+          "city": "Panama City"
         },
         "status": {
           "long": "Match Finished",
@@ -87864,13 +87864,13 @@
     {
       "fixture": {
         "id": 1649504,
-        "referee": "Jon Freemon",
+        "referee": "J. Freemon",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T06:45:00+03:00",
         "timestamp": 1795923900,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795923900,
+          "second": 1795927500
         },
         "venue": {
           "id": 1748,
@@ -87922,8 +87922,8 @@
           "away": 2
         },
         "extratime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "penalty": {
           "home": 3,
@@ -121394,18 +121394,18 @@
     {
       "fixture": {
         "id": 1494345,
-        "referee": "Granit Maqedonci",
+        "referee": "Granit Maqedonci, Sweden",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T17:00:00+03:00",
         "timestamp": 1795960800,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795960800,
+          "second": 1795964400
         },
         "venue": {
           "id": 1505,
           "name": "Stora Valla",
-          "city": "Degfors"
+          "city": "Degerfors"
         },
         "status": {
           "long": "Match Finished",
@@ -121464,13 +121464,13 @@
     {
       "fixture": {
         "id": 1494346,
-        "referee": "Glenn Nyberg",
+        "referee": "Glenn Nyberg, Sweden",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T17:00:00+03:00",
         "timestamp": 1795960800,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795960800,
+          "second": 1795964400
         },
         "venue": {
           "id": 1506,
@@ -121534,13 +121534,13 @@
     {
       "fixture": {
         "id": 1494347,
-        "referee": "Sars Joakim",
+        "referee": "Joakim Ostling, Sweden",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T17:00:00+03:00",
         "timestamp": 1795960800,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795960800,
+          "second": 1795964400
         },
         "venue": {
           "id": 1507,
@@ -121604,13 +121604,13 @@
     {
       "fixture": {
         "id": 1494348,
-        "referee": "Kristoffer Karlsson",
+        "referee": "Kristoffer Karlsson, Sweden",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T17:00:00+03:00",
         "timestamp": 1795960800,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795960800,
+          "second": 1795964400
         },
         "venue": {
           "id": 1509,
@@ -121674,13 +121674,13 @@
     {
       "fixture": {
         "id": 1494349,
-        "referee": "Oscar Johnson",
+        "referee": "Oscar Johnson, Sweden",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T17:00:00+03:00",
         "timestamp": 1795960800,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795960800,
+          "second": 1795964400
         },
         "venue": {
           "id": 1512,
@@ -121744,13 +121744,13 @@
     {
       "fixture": {
         "id": 1494350,
-        "referee": "Victor Wolf",
+        "referee": "Victor Wolf, Sweden",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T17:00:00+03:00",
         "timestamp": 1795960800,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795960800,
+          "second": 1795964400
         },
         "venue": {
           "id": 1517,
@@ -121814,13 +121814,13 @@
     {
       "fixture": {
         "id": 1494351,
-        "referee": "Adam Ladeback",
+        "referee": "Adam Ladeback, Sweden",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T17:00:00+03:00",
         "timestamp": 1795960800,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795960800,
+          "second": 1795964400
         },
         "venue": {
           "id": 1518,
@@ -121884,18 +121884,18 @@
     {
       "fixture": {
         "id": 1494352,
-        "referee": "Fredrik Klitte",
+        "referee": "Fredrik Klitte, Sweden",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T17:00:00+03:00",
         "timestamp": 1795960800,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795960800,
+          "second": 1795964400
         },
         "venue": {
           "id": 19703,
           "name": "Hitachi Energy Arena",
-          "city": "Westeros"
+          "city": "Vasteras"
         },
         "status": {
           "long": "Match Finished",
@@ -142884,17 +142884,17 @@
     {
       "fixture": {
         "id": 1651631,
-        "referee": "Pablo Dovalo",
+        "referee": "P. Dovalo",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-29T23:00:00+03:00",
         "timestamp": 1795982400,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795982400,
+          "second": 1795986000
         },
         "venue": {
           "id": 19391,
-          "name": "Estadio Dr. Lisandro de la Torre",
+          "name": "Estadio Gigante de Arroyito",
           "city": "Rosario"
         },
         "status": {
@@ -145614,13 +145614,13 @@
     {
       "fixture": {
         "id": 1652887,
-        "referee": "Dario Herrera",
+        "referee": "D. Herrera",
         "timezone": "Europe/Istanbul",
         "date": "2026-11-30T02:30:00+03:00",
         "timestamp": 1795995000,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1795995000,
+          "second": 1795998600
         },
         "venue": {
           "id": 46,
@@ -145899,7 +145899,7 @@
         "date": "2026-11-30T11:00:00+03:00",
         "timestamp": 1796025600,
         "periods": {
-          "first": null,
+          "first": 1796025600,
           "second": null
         },
         "venue": {
@@ -145908,9 +145908,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
           "extra": null
         }
       },
@@ -145929,23 +145929,23 @@
           "id": 28720,
           "name": "Pesinga Ngawi",
           "logo": "https://media.api-sports.io/football/teams/28720.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 15814,
           "name": "Persibo",
           "logo": "https://media.api-sports.io/football/teams/15814.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -145969,7 +145969,7 @@
         "date": "2026-11-30T11:30:00+03:00",
         "timestamp": 1796027400,
         "periods": {
-          "first": null,
+          "first": 1796027400,
           "second": null
         },
         "venue": {
@@ -145978,9 +145978,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 20,
           "extra": null
         }
       },
@@ -146009,13 +146009,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -146039,7 +146039,7 @@
         "date": "2026-11-30T11:30:00+03:00",
         "timestamp": 1796027400,
         "periods": {
-          "first": null,
+          "first": 1796027400,
           "second": null
         },
         "venue": {
@@ -146048,9 +146048,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 21,
           "extra": null
         }
       },
@@ -146079,13 +146079,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -146179,7 +146179,7 @@
         "date": "2026-11-30T11:30:00+03:00",
         "timestamp": 1796027400,
         "periods": {
-          "first": null,
+          "first": 1796027400,
           "second": null
         },
         "venue": {
@@ -146188,9 +146188,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 20,
           "extra": null
         }
       },
@@ -146219,13 +146219,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -146249,7 +146249,7 @@
         "date": "2026-11-30T11:30:00+03:00",
         "timestamp": 1796027400,
         "periods": {
-          "first": null,
+          "first": 1796027400,
           "second": null
         },
         "venue": {
@@ -146258,9 +146258,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 20,
           "extra": null
         }
       },
@@ -146279,23 +146279,23 @@
           "id": 28717,
           "name": "Persipani Paniai",
           "logo": "https://media.api-sports.io/football/teams/28717.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 28709,
           "name": "Donggala United",
           "logo": "https://media.api-sports.io/football/teams/28709.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
           "home": null,
@@ -146319,7 +146319,7 @@
         "date": "2026-11-30T11:30:00+03:00",
         "timestamp": 1796027400,
         "periods": {
-          "first": null,
+          "first": 1796027400,
           "second": null
         },
         "venue": {
@@ -146328,9 +146328,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 21,
           "extra": null
         }
       },
@@ -146359,13 +146359,13 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
           "home": null,
@@ -157724,7 +157724,7 @@
     {
       "fixture": {
         "id": 1629992,
-        "referee": null,
+        "referee": "Zaid Thamer Mohammed",
         "timezone": "Europe/Istanbul",
         "date": "2026-12-01T13:00:00+03:00",
         "timestamp": 1796119200,
@@ -159684,7 +159684,7 @@
     {
       "fixture": {
         "id": 1629994,
-        "referee": null,
+        "referee": "Muhammad Nazmi Bin Nasaruddin",
         "timezone": "Europe/Istanbul",
         "date": "2026-12-01T15:15:00+03:00",
         "timestamp": 1796127300,
@@ -406223,76 +406223,6 @@
     },
     {
       "fixture": {
-        "id": 1602587,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-12-12T12:00:00+03:00",
-        "timestamp": 1797066000,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": 1313,
-          "name": "Stadionul Concordia",
-          "city": "Chiajna"
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 284,
-        "name": "Liga II",
-        "country": "Romania",
-        "logo": "https://media.api-sports.io/football/leagues/284.png",
-        "flag": "https://media.api-sports.io/flags/ro.svg",
-        "season": 2026,
-        "round": "Regular Season - 17",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 2580,
-          "name": "Concordia",
-          "logo": "https://media.api-sports.io/football/teams/2580.png",
-          "winner": null
-        },
-        "away": {
-          "id": 7466,
-          "name": "CSA Steaua Bucureşti",
-          "logo": "https://media.api-sports.io/football/teams/7466.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
         "id": 1602589,
         "referee": null,
         "timezone": "Europe/Istanbul",
@@ -521513,6 +521443,76 @@
     },
     {
       "fixture": {
+        "id": 1622675,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-12-14T17:20:00+03:00",
+        "timestamp": 1797258000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Al Kuwait Sports Club Stadium",
+          "city": "Kuwait"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 330,
+        "name": "Premier League",
+        "country": "Kuwait",
+        "logo": "https://media.api-sports.io/football/leagues/330.png",
+        "flag": "https://media.api-sports.io/flags/kw.svg",
+        "season": 2026,
+        "round": "Regular Season - 11",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 3535,
+          "name": "Al Kuwait",
+          "logo": "https://media.api-sports.io/football/teams/3535.png",
+          "winner": null
+        },
+        "away": {
+          "id": 3533,
+          "name": "Al Fahaheel",
+          "logo": "https://media.api-sports.io/football/teams/3533.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
         "id": 1627358,
         "referee": null,
         "timezone": "Europe/Istanbul",
@@ -522255,6 +522255,76 @@
           "id": 853,
           "name": "CSKA Sofia",
           "logo": "https://media.api-sports.io/football/teams/853.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1622678,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-12-14T19:35:00+03:00",
+        "timestamp": 1797266100,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 330,
+        "name": "Premier League",
+        "country": "Kuwait",
+        "logo": "https://media.api-sports.io/football/leagues/330.png",
+        "flag": "https://media.api-sports.io/flags/kw.svg",
+        "season": 2026,
+        "round": "Regular Season - 11",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 3540,
+          "name": "Kazma",
+          "logo": "https://media.api-sports.io/football/teams/3540.png",
+          "winner": null
+        },
+        "away": {
+          "id": 3536,
+          "name": "Al Nasar",
+          "logo": "https://media.api-sports.io/football/teams/3536.png",
           "winner": null
         }
       },
@@ -523543,146 +523613,6 @@
     },
     {
       "fixture": {
-        "id": 1622675,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-12-14T21:45:00+03:00",
-        "timestamp": 1797273900,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": "Al Kuwait Sports Club Stadium",
-          "city": "Kuwait"
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 330,
-        "name": "Premier League",
-        "country": "Kuwait",
-        "logo": "https://media.api-sports.io/football/leagues/330.png",
-        "flag": "https://media.api-sports.io/flags/kw.svg",
-        "season": 2026,
-        "round": "Regular Season - 11",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 3535,
-          "name": "Al Kuwait",
-          "logo": "https://media.api-sports.io/football/teams/3535.png",
-          "winner": null
-        },
-        "away": {
-          "id": 3533,
-          "name": "Al Fahaheel",
-          "logo": "https://media.api-sports.io/football/teams/3533.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1622678,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-12-14T21:45:00+03:00",
-        "timestamp": 1797273900,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 330,
-        "name": "Premier League",
-        "country": "Kuwait",
-        "logo": "https://media.api-sports.io/football/leagues/330.png",
-        "flag": "https://media.api-sports.io/flags/kw.svg",
-        "season": 2026,
-        "round": "Regular Season - 11",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 3540,
-          "name": "Kazma",
-          "logo": "https://media.api-sports.io/football/teams/3540.png",
-          "winner": null
-        },
-        "away": {
-          "id": 3536,
-          "name": "Al Nasar",
-          "logo": "https://media.api-sports.io/football/teams/3536.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
         "id": 1621107,
         "referee": null,
         "timezone": "Europe/Istanbul",
@@ -524775,76 +524705,6 @@
           "id": 217,
           "name": "SC Braga",
           "logo": "https://media.api-sports.io/football/teams/217.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1598781,
-        "referee": null,
-        "timezone": "Europe/Istanbul",
-        "date": "2026-12-14T23:15:00+03:00",
-        "timestamp": 1797279300,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 701,
-        "name": "Liga Revelação U23",
-        "country": "Portugal",
-        "logo": "https://media.api-sports.io/football/leagues/701.png",
-        "flag": "https://media.api-sports.io/flags/pt.svg",
-        "season": 2026,
-        "round": "Regular Season - 15",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 15470,
-          "name": "Sporting CP U23",
-          "logo": "https://media.api-sports.io/football/teams/15470.png",
-          "winner": null
-        },
-        "away": {
-          "id": 15464,
-          "name": "Famalicão U23",
-          "logo": "https://media.api-sports.io/football/teams/15464.png",
           "winner": null
         }
       },
@@ -531243,6 +531103,76 @@
     },
     {
       "fixture": {
+        "id": 1602587,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-12-15T20:00:00+03:00",
+        "timestamp": 1797354000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 1313,
+          "name": "Stadionul Concordia",
+          "city": "Chiajna"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 284,
+        "name": "Liga II",
+        "country": "Romania",
+        "logo": "https://media.api-sports.io/football/leagues/284.png",
+        "flag": "https://media.api-sports.io/flags/ro.svg",
+        "season": 2026,
+        "round": "Regular Season - 17",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 2580,
+          "name": "Concordia",
+          "logo": "https://media.api-sports.io/football/teams/2580.png",
+          "winner": null
+        },
+        "away": {
+          "id": 7466,
+          "name": "CSA Steaua Bucureşti",
+          "logo": "https://media.api-sports.io/football/teams/7466.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
         "id": 1603639,
         "referee": null,
         "timezone": "Europe/Istanbul",
@@ -534435,6 +534365,76 @@
           "id": 522,
           "name": "Palermo",
           "logo": "https://media.api-sports.io/football/teams/522.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1598781,
+        "referee": null,
+        "timezone": "Europe/Istanbul",
+        "date": "2026-12-15T23:15:00+03:00",
+        "timestamp": 1797365700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 701,
+        "name": "Liga Revelação U23",
+        "country": "Portugal",
+        "logo": "https://media.api-sports.io/football/leagues/701.png",
+        "flag": "https://media.api-sports.io/flags/pt.svg",
+        "season": 2026,
+        "round": "Regular Season - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 15470,
+          "name": "Sporting CP U23",
+          "logo": "https://media.api-sports.io/football/teams/15470.png",
+          "winner": null
+        },
+        "away": {
+          "id": 15464,
+          "name": "Famalicão U23",
+          "logo": "https://media.api-sports.io/football/teams/15464.png",
           "winner": null
         }
       },
