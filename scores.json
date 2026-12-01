@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T01:48:10.353848+00:00",
+  "updated_at": "2026-12-01T04:05:19.360192+00:00",
   "date": "2026-12-01",
   "dates": [
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
-    "2026-12-21",
-    "2026-12-22"
+    "2026-12-27",
+    "2026-12-28"
   ],
   "horizon_days": 30,
   "response": [
@@ -772,8 +772,8 @@
           "away": 1
         },
         "extratime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "penalty": {
           "home": 4,
@@ -57192,8 +57192,8 @@
           "away": 1
         },
         "extratime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "penalty": {
           "home": 4,
@@ -74639,8 +74639,8 @@
         "date": "2026-12-01T03:30:00+03:00",
         "timestamp": 1796085000,
         "periods": {
-          "first": null,
-          "second": null
+          "first": 1796085000,
+          "second": 1796088600
         },
         "venue": {
           "id": null,
@@ -74648,9 +74648,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
           "extra": null
         }
       },
@@ -74669,18 +74669,18 @@
           "id": 8242,
           "name": "River Plate",
           "logo": "https://media.api-sports.io/football/teams/8242.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 8239,
           "name": "La Fama",
           "logo": "https://media.api-sports.io/football/teams/8239.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 6
       },
       "score": {
         "halftime": {
@@ -74688,8 +74688,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 6
         },
         "extratime": {
           "home": null,
@@ -74710,7 +74710,7 @@
         "timestamp": 1796086800,
         "periods": {
           "first": 1796086800,
-          "second": null
+          "second": 1796090400
         },
         "venue": {
           "id": null,
@@ -74718,10 +74718,10 @@
           "city": null
         },
         "status": {
-          "long": "First Half",
-          "short": "1H",
-          "elapsed": 45,
-          "extra": 3
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 5
         }
       },
       "league": {
@@ -74749,7 +74749,7 @@
         }
       },
       "goals": {
-        "home": 2,
+        "home": 3,
         "away": 0
       },
       "score": {
@@ -74758,8 +74758,8 @@
           "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -74784,8 +74784,8 @@
         },
         "venue": {
           "id": null,
-          "name": null,
-          "city": null
+          "name": "Chongqing Yongchuan Sports Center Stadium",
+          "city": "Chongqing"
         },
         "status": {
           "long": "Not Started",
@@ -74854,8 +74854,8 @@
         },
         "venue": {
           "id": null,
-          "name": null,
-          "city": null
+          "name": "Tu Do Stadium",
+          "city": "Hue"
         },
         "status": {
           "long": "Not Started",
@@ -74923,9 +74923,9 @@
           "second": null
         },
         "venue": {
-          "id": null,
-          "name": null,
-          "city": null
+          "id": 6344,
+          "name": "Long An Stadium",
+          "city": "Tan An"
         },
         "status": {
           "long": "Not Started",
@@ -75064,8 +75064,8 @@
         },
         "venue": {
           "id": 21483,
-          "name": "Bashundhara Kings Arena",
-          "city": "Dhaka"
+          "name": "Comilla Stadium",
+          "city": "Comilla"
         },
         "status": {
           "long": "Not Started",
@@ -85372,7 +85372,7 @@
         "flag": null,
         "season": 2026,
         "round": "2nd Preliminary Round",
-        "standings": false
+        "standings": true
       },
       "teams": {
         "home": {
@@ -86473,7 +86473,7 @@
           "second": null
         },
         "venue": {
-          "id": null,
+          "id": 1065,
           "name": "Victor Tedesco Stadium",
           "city": "Hamrun"
         },
@@ -90174,7 +90174,7 @@
     {
       "fixture": {
         "id": 1651155,
-        "referee": null,
+        "referee": "Santiago Bismarks",
         "timezone": "Europe/Istanbul",
         "date": "2026-12-02T02:20:00+03:00",
         "timestamp": 1796167200,
@@ -90384,7 +90384,7 @@
     {
       "fixture": {
         "id": 1651156,
-        "referee": null,
+        "referee": "Wilmar Roldan",
         "timezone": "Europe/Istanbul",
         "date": "2026-12-02T04:30:00+03:00",
         "timestamp": 1796175000,
@@ -108584,7 +108584,7 @@
     {
       "fixture": {
         "id": 1637926,
-        "referee": null,
+        "referee": "Claudio Giuseppe Allegretta",
         "timezone": "Europe/Istanbul",
         "date": "2026-12-02T23:00:00+03:00",
         "timestamp": 1796241600,
