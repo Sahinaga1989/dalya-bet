@@ -40,17 +40,14 @@ jobs:
           if not KEY:
               raise SystemExit('API_FOOTBALL_KEY veya API_KEY GitHub secret eksik')
           BASE = 'https://v3.football.api-sports.io/'
-          MAX_RUN = 250
-          MAX_DAILY = 7500  # This workflow only; keep quota for other API consumers
+          MAX_RUN = 4
+          MAX_DAILY = 96  # Free plan: reserve four requests for other consumers
           MAX_MATCHES = 1000
           RETRY_HOURS = 4
           CUP_ID = 206
           now = dt.datetime.now(dt.timezone.utc)
           today = now.astimezone(ZoneInfo('Europe/Istanbul')).date()
-          dates = [(today + dt.timedelta(days=i)).isoformat() for i in (-2, -1, 0, 1)]  # Refresh last 2 days for coupon settlement, plus today and tomorrow
-          # Refresh two more days per run, rotating across a 30-day horizon.
-          rotation = (int(now.timestamp()) // 3600) % 14
-          dates += [(today + dt.timedelta(days=2 + (rotation * 2 + j) % 28)).isoformat() for j in range(2)]
+          dates = [(today + dt.timedelta(days=i)).isoformat() for i in (-1, 0, 1)]
           stamp = now.isoformat()
           day_key = today.isoformat()
 
@@ -174,7 +171,7 @@ jobs:
               # Preserve future fixtures until their next rotating refresh.
               if isinstance(old_scores, dict):
                   matches.extend(m for m in old_scores.get('response', [])
-                                 if isinstance(m, dict) and (today - dt.timedelta(days=2)).isoformat() <= local_date(m)
+                                 if isinstance(m, dict) and dates[0] <= local_date(m) <= dates[-1]
                                  <= (today + dt.timedelta(days=29)).isoformat()
                                  and local_date(m) not in dates)
               for day in dates:
@@ -318,7 +315,7 @@ jobs:
               if odds_errors:
                   print('UYARI: Toplu oran API hatalari:', '; '.join(odds_errors))
               score_payload = {'updated_at': stamp, 'date': today.isoformat(),
-                               'dates': dates, 'horizon_days': 30, 'response': fixtures}
+                               'dates': dates, 'horizon_days': 3, 'response': fixtures}
               if not fixtures:
                   raise RuntimeError('Bos fikstur mevcut dosyalarin uzerine yazilmadi')
               # Small, browser-friendly fixture payload; full files stay unchanged for compatibility.
