@@ -41,7 +41,7 @@ jobs:
               raise SystemExit('API_FOOTBALL_KEY veya API_KEY GitHub secret eksik')
           BASE = 'https://v3.football.api-sports.io/'
           MAX_RUN = 4
-          MAX_DAILY = 96  # Free plan: reserve four requests for other consumers
+          MAX_DAILY = 100  # Free plan daily allowance
           MAX_MATCHES = 1000
           RETRY_HOURS = 4
           CUP_ID = 206
